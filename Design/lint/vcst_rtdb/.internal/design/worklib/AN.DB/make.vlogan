@@ -1,0 +1,72 @@
+
+VLOGAN	= vlogan
+VLOGAN_OPT	= -kdb=common_elab +v2k +incdir+./ -skip_translate_body +define+SYNTHESIS -full64 -full64
+
+all :		_VCSgd_3oZjSb_1.db \
+	_VCSgd_ogO6W_1.db \
+	_VCSgd_VYEgyc_1.db \
+	_VCSgd_vcdvZd_1.db \
+	_VCSgd_mc0KNe_1.db \
+	_VCSgd_1JWt1_1.db \
+	_VCSgd_rZcHyd_1.db \
+	_VCSgd_FXjqw_1.db \
+	_VCSgd_j8Pc8b_1.db \
+	_VCSgd_jBAPse_1.db \
+	_VCSgd_1UNNue_1.db \
+	_VCSgd_uhegCd_1.db \
+	_VCSgd_zxlAYd_1.db \
+
+
+
+_VCSgd_3oZjSb_1.db :	./../rtl/axi_2_apb_top.v 
+		${VLOGAN}  ${VLOGAN_OPT} ./../rtl/axi_2_apb_top.v
+
+
+_VCSgd_ogO6W_1.db :	./../rtl/pulse_sync.v 
+		${VLOGAN}  ${VLOGAN_OPT} ./../rtl/pulse_sync.v
+
+
+_VCSgd_VYEgyc_1.db :	./../rtl/AXI_slave.v 
+		${VLOGAN}  ${VLOGAN_OPT} ./../rtl/AXI_slave.v
+
+
+_VCSgd_vcdvZd_1.db :	./../rtl/sram.v 
+		${VLOGAN}  ${VLOGAN_OPT} ./../rtl/sram.v
+
+
+_VCSgd_mc0KNe_1.db :	./../rtl/dp_fifo.v 
+		${VLOGAN}  ${VLOGAN_OPT} ./../rtl/dp_fifo.v
+
+
+_VCSgd_1JWt1_1.db :	./../rtl/fifo_sb.v 
+		${VLOGAN}  ${VLOGAN_OPT} ./../rtl/fifo_sb.v
+
+
+_VCSgd_rZcHyd_1.db :	./../rtl/addr_cal.v 
+		${VLOGAN}  ${VLOGAN_OPT} ./../rtl/addr_cal.v
+
+
+_VCSgd_FXjqw_1.db :	./../rtl/sync_fifo.v 
+		${VLOGAN}  ${VLOGAN_OPT} ./../rtl/sync_fifo.v
+
+
+_VCSgd_j8Pc8b_1.db :	./../rtl/sync_sram.v 
+		${VLOGAN}  ${VLOGAN_OPT} ./../rtl/sync_sram.v
+
+
+_VCSgd_jBAPse_1.db :	./../rtl/arbiter.v 
+		${VLOGAN}  ${VLOGAN_OPT} ./../rtl/arbiter.v
+
+
+_VCSgd_1UNNue_1.db :	./../rtl/apb_csr.v 
+		${VLOGAN}  ${VLOGAN_OPT} ./../rtl/apb_csr.v
+
+
+_VCSgd_uhegCd_1.db :	./../rtl/apb_master_if.v 
+		${VLOGAN}  ${VLOGAN_OPT} ./../rtl/apb_master_if.v
+
+
+_VCSgd_zxlAYd_1.db :	./../rtl/apb_slave_selector.v 
+		${VLOGAN}  ${VLOGAN_OPT} ./../rtl/apb_slave_selector.v
+
+

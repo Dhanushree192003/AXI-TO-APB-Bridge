@@ -1,0 +1,6 @@
+BEGIN_VIOLATION
+RULE_NAME:SFCORW
+VCS_SEVERITY:Warning
+MESSAGE:  Source file &quot;../../rtl/*.v&quot; cannot be opened for reading due to &apos;No such VCST_RETfile or directory&apos;.VCST_RETIt will be skipped.VCST_RETVCST_RET
+END_VIOLATION
+

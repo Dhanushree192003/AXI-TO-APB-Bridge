@@ -1,0 +1,6 @@
+# Gate Counts 
+Number of Flat Instances = 25144
+Number of Operator = 25144
+Number of Libcells = 0
+Number of Black-Box Instances = 0
+

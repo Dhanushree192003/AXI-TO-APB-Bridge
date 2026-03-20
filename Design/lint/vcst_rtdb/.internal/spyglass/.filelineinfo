@@ -1,0 +1,6 @@
+<Data Filename="./../rtl/arbiter.v" Cont="" Gate="" Block="116-161 234-264 198-228" latch_blk=""> </Data>
+<Data Filename="./../rtl/apb_master_if.v" Cont="" Gate="" Block="123-160" latch_blk=""> </Data>
+<Data Filename="./../rtl/apb_slave_selector.v" Cont="" Gate="" Block="122-180 96-116 47-67 71-91" latch_blk=""> </Data>
+<Data Filename="./../rtl/AXI_slave.v" Cont="" Gate="" Block="248-253 235-240 219-226 123-153 170-186" latch_blk=""> </Data>
+<Data Filename="./../rtl/sync_fifo.v" Cont="" Gate="" Block="103-108 83-88 93-98" latch_blk=""> </Data>
+<Data Filename="./../rtl/apb_csr.v" Cont="" Gate="" Block="67-72 37-61" latch_blk=""> </Data>

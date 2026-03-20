@@ -1,0 +1,8 @@
+BEGIN_VIOLATION
+	RULENAME:LibNameOfTopModule
+	FILE_NAME:./../rtl/axi_2_apb_top.v
+	LINE_NUMBER:2
+	MESSAGELABEL:LibNameOfTopModule_ve
+	%1(LIBNAME):DEFAULT
+END_VIOLATION
+

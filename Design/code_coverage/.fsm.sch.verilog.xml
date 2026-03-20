@@ -1,0 +1,27 @@
+<Command name="schRTLInfo"  delimiter="."  >
+<RTLBlock >
+<RTLInfo   name="state_0"  type="2"  fileName="../rtl/apb_csr.v"  >
+    <Seg beginLine="32"  endLine="51"  />
+  </RTLInfo>
+<Instance name="axi_2_apb_top.APB_CSR_DUT"  />
+</RTLBlock>
+<RTLBlock >
+<RTLInfo   name="state_1"  type="2"  fileName="../rtl/arbiter.v"  >
+    <Seg beginLine="111"  endLine="126"  />
+  </RTLInfo>
+<Instance name="axi_2_apb_top.APB_MASTER_DUT.ARBITER_DUT"  />
+</RTLBlock>
+<RTLBlock >
+<RTLInfo   name="wr_state_2"  type="2"  fileName="../rtl/AXI_slave.v"  >
+    <Seg beginLine="118"  endLine="145"  />
+  </RTLInfo>
+<Instance name="axi_2_apb_top.AXI_SLAVE_DUT"  />
+<Instance name="AXI_slave_tb.DUT"  />
+</RTLBlock>
+<RTLBlock >
+<RTLInfo   name="state_3"  type="2"  fileName="../rtl/apb_master_if.v"  >
+    <Seg beginLine="118"  endLine="148"  />
+  </RTLInfo>
+<Instance name="axi_2_apb_top.APB_MASTER_DUT"  />
+</RTLBlock>
+</Command>

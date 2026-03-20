@@ -1,0 +1,564 @@
+$date
+	Wed Mar 18 16:34:10 2026
+$end
+
+$version
+	Synopsys VCS version T-2022.06-SP1_Full64
+$end
+
+$timescale
+	1ps
+$end
+
+$comment Csum: 1 61ded330a56eb340 $end
+
+
+$scope module AXI_slave_tb $end
+$var reg 1 ! Aclk $end
+$var reg 1 " Aresetn $end
+$var reg 4 # Awid [3:0] $end
+$var reg 32 $ Awaddr [31:0] $end
+$var reg 4 % Awlen [3:0] $end
+$var reg 3 & Awsize [2:0] $end
+$var reg 2 ' Awburst [1:0] $end
+$var reg 3 ( Awprot [2:0] $end
+$var reg 1 ) Awvalid $end
+$var wire 1 * Awready $end
+$var reg 32 + Wdata [31:0] $end
+$var reg 4 , Wstrb [3:0] $end
+$var reg 1 - Wlast $end
+$var reg 1 . Wvalid $end
+$var wire 1 / Wready $end
+$var wire 4 0 Bid [3:0] $end
+$var wire 2 1 Bresp [1:0] $end
+$var wire 1 2 Bvalid $end
+$var reg 1 3 Bready $end
+$var reg 4 4 Arid [3:0] $end
+$var reg 32 5 Araddr [31:0] $end
+$var reg 4 6 Arlen [3:0] $end
+$var reg 3 7 Arsize [2:0] $end
+$var reg 2 8 Arburst [1:0] $end
+$var reg 3 9 Arprot [2:0] $end
+$var reg 1 : Arvalid $end
+$var wire 1 ; Arready $end
+$var wire 4 < Rid [3:0] $end
+$var wire 32 = Rdata [31:0] $end
+$var wire 2 > rresp [1:0] $end
+$var reg 1 ? Rready $end
+$var wire 1 @ Rlast $end
+$var wire 1 A Rvalid $end
+$var wire 48 B w_addr_ctrl [47:0] $end
+$var wire 1 C w_addr_wen $end
+$var reg 1 D w_addr_full $end
+$var wire 37 E w_data_ctrl [36:0] $end
+$var wire 1 F w_data_wen $end
+$var reg 1 G w_data_full $end
+$var wire 48 H r_addr_ctrl [47:0] $end
+$var wire 1 I r_addr_wen $end
+$var reg 1 J r_addr_full $end
+$var reg 39 K r_data_ctrl [38:0] $end
+$var reg 1 L r_data_empty $end
+$var wire 1 M r_data_ren $end
+$var reg 2 N wr_resp_2_axi [1:0] $end
+$var reg 4 O wr_bid_2_axi [3:0] $end
+$var reg 1 P mstr_wr_2_axi $end
+$var reg 1 Q use_mwerr_resp $end
+
+$scope task reset $end
+$upscope $end
+
+
+$scope task initialize $end
+$upscope $end
+
+
+$scope task write_add $end
+$var reg 4 R id [3:0] $end
+$var reg 32 S addr [31:0] $end
+$var reg 4 T len [3:0] $end
+$var reg 3 U size [2:0] $end
+$var reg 2 V burst [1:0] $end
+$var reg 2 W prot [1:0] $end
+$var reg 1 X valid $end
+$var reg 1 Y full $end
+$upscope $end
+
+
+$scope task write_data $end
+$var reg 32 Z data [31:0] $end
+$var reg 4 [ strb [3:0] $end
+$var reg 1 \ last $end
+$var reg 1 ] vld $end
+$var reg 1 ^ data_full $end
+$upscope $end
+
+
+$scope task read_add $end
+$var reg 4 _ id [3:0] $end
+$var reg 32 ` addr [31:0] $end
+$var reg 4 a len [3:0] $end
+$var reg 3 b size [2:0] $end
+$var reg 2 c burst [1:0] $end
+$var reg 2 d prot [1:0] $end
+$var reg 1 e valid $end
+$var reg 1 f full $end
+$upscope $end
+
+
+$scope task read_data $end
+$var reg 1 g ready $end
+$var reg 39 h ctrl [38:0] $end
+$var reg 1 i empty $end
+$upscope $end
+
+
+$scope task response $end
+$var reg 1 j ready $end
+$var reg 2 k resp_2_axi [1:0] $end
+$var reg 4 l bid_2_axi [3:0] $end
+$var reg 1 m mstr_2_axi $end
+$var reg 1 n mwerr_resp $end
+$upscope $end
+
+
+$scope module DUT $end
+$var wire 1 o Aclk $end
+$var wire 1 p Aresetn $end
+$var wire 4 q Awid [3:0] $end
+$var wire 32 r Awaddr [31:0] $end
+$var wire 4 s Awlen [3:0] $end
+$var wire 3 t Awsize [2:0] $end
+$var wire 2 u Awburst [1:0] $end
+$var wire 3 v Awprot [2:0] $end
+$var wire 1 w Awvalid $end
+$var wire 1 * Awready $end
+$var wire 32 x Wdata [31:0] $end
+$var wire 4 y Wstrb [3:0] $end
+$var wire 1 z Wlast $end
+$var wire 1 { Wvalid $end
+$var wire 1 / Wready $end
+$var reg 4 | Bid [3:0] $end
+$var reg 2 } Bresp [1:0] $end
+$var reg 1 ~ Bvalid $end
+$var wire 1 "! Bready $end
+$var wire 4 "" Arid [3:0] $end
+$var wire 32 "# Araddr [31:0] $end
+$var wire 4 "$ Arlen [3:0] $end
+$var wire 3 "% Arsize [2:0] $end
+$var wire 2 "& Arburst [1:0] $end
+$var wire 3 "' Arprot [2:0] $end
+$var wire 1 "( Arvalid $end
+$var wire 1 ; Arready $end
+$var wire 4 < Rid [3:0] $end
+$var wire 32 = Rdata [31:0] $end
+$var wire 2 > rresp [1:0] $end
+$var wire 1 ") Rready $end
+$var reg 1 "* Rlast $end
+$var wire 1 A Rvalid $end
+$var wire 48 B w_addr_ctrl [47:0] $end
+$var wire 1 C w_addr_wen $end
+$var wire 1 "+ w_addr_full $end
+$var wire 37 E w_data_ctrl [36:0] $end
+$var wire 1 F w_data_wen $end
+$var wire 1 ", w_data_full $end
+$var wire 48 H r_addr_ctrl [47:0] $end
+$var wire 1 I r_addr_wen $end
+$var wire 1 "- r_addr_full $end
+$var wire 39 ". r_data_ctrl [38:0] $end
+$var wire 1 "/ r_data_empty $end
+$var wire 1 M r_data_ren $end
+$var wire 2 "0 wr_resp_2_axi [1:0] $end
+$var wire 4 "1 wr_bid_2_axi [3:0] $end
+$var wire 1 "2 mstr_wr_2_axi $end
+$var wire 1 "3 use_mwerr_resp $end
+$var wire 1 "4 rlast $end
+$var wire 1 "5 mstr_wr_2_axi_s $end
+$var reg 1 "6 w_axi_addr_vld $end
+$var reg 2 "7 wr_state [1:0] $end
+$var reg 2 "8 wr_next_state [1:0] $end
+$var reg 1 "9 r_state $end
+$var reg 1 ": r_next_state $end
+
+$scope module pulse_sync_u_mstr_wr_2_axi $end
+$var wire 1 o clk $end
+$var wire 1 p rstn $end
+$var wire 1 "2 d $end
+$var wire 1 "5 p $end
+$var reg 1 "; meta1 $end
+$var reg 1 "< meta2 $end
+$var reg 1 "= meta3 $end
+$upscope $end
+
+$upscope $end
+
+$upscope $end
+
+$enddefinitions $end
+
+#0
+$dumpvars
+0!
+x"
+0:
+0)
+03
+x2
+0@
+0?
+0-
+0.
+0P
+0J
+0L
+xf
+xe
+xi
+xg
+xm
+xn
+xj
+0Q
+0D
+0G
+xY
+xX
+x^
+x\
+x]
+b00000000000000000000000000000000 5
+b00 8
+b0000 4
+b0000 6
+b000 9
+b000 7
+b00000000000000000000000000000000 $
+b00 '
+b0000 #
+b0000 %
+b000 (
+b000 &
+b0000 0
+bxx 1
+b00000000000000000000000000000000 +
+b0000 ,
+b000000000000000000000000000000000000000 K
+bxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx `
+bxx c
+bxxxx _
+bxxxx a
+bxx d
+bxxx b
+bxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx h
+bxxxx l
+bxx k
+b0000 O
+b00 N
+bxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx S
+bxx V
+bxxxx R
+bxxxx T
+bxx W
+bxxx U
+bxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx Z
+bxxxx [
+x~
+0"*
+0":
+x"9
+0"4
+x"6
+b0000 |
+bxx }
+b00 "8
+bxx "7
+x";
+x"<
+x"=
+0o
+xp
+b0000 q
+b00000000000000000000000000000000 r
+b0000 s
+b000 t
+b00 u
+b000 v
+0w
+b00000000000000000000000000000000 x
+b0000 y
+0z
+0{
+0"!
+b0000 ""
+b00000000000000000000000000000000 "#
+b0000 "$
+b000 "%
+b00 "&
+b000 "'
+0"(
+0")
+0"+
+1*
+0",
+1/
+0"-
+1;
+b000000000000000000000000000000000000000 ".
+0"/
+b00 "0
+b0000 "1
+0"2
+0"3
+b0000 <
+b00000000000000000000000000000000 =
+b00 >
+xA
+b000000000000000000000000000000000000000000000000 B
+0C
+b0000000000000000000000000000000000000 E
+0F
+b000000000000000000000000000000000000000000000000 H
+0I
+xM
+x"5
+$end
+#5000
+1!
+1o
+b00 "7
+0"9
+0A
+1M
+0"6
+0";
+0~
+02
+1":
+#10000
+0!
+0o
+0"
+0p
+b00 }
+b00 1
+0"<
+0"5
+0"=
+#15000
+1!
+1o
+#20000
+0!
+0o
+1"
+1p
+b0001 R
+b00000000000000000000000001001000 S
+b0010 T
+b000 U
+b01 V
+1X
+1Y
+b0001 #
+b0001 q
+b00000000000000000000000001001000 $
+b00000000000000000000000001001000 r
+b0010 %
+b0010 s
+b01 '
+b01 u
+b0xx (
+b0xx v
+1)
+1w
+1C
+1D
+1"+
+0*
+0C
+b00000000000000000000010000010101 Z
+b0011 [
+0\
+1]
+0^
+b00000000000000000000010000010101 +
+b00000000000000000000010000010101 x
+b0011 ,
+b0011 y
+1.
+1{
+1F
+b1100 _
+b00000000000000000001010001111001 `
+b1010 a
+b001 b
+b10 c
+b01 d
+1e
+0f
+b1100 4
+b1100 ""
+b00000000000000000001010001111001 5
+b00000000000000000001010001111001 "#
+b1010 6
+b1010 "$
+b001 7
+b001 "%
+b10 8
+b10 "&
+b001 9
+b001 "'
+1:
+1"(
+1I
+1g
+b000000000000000000000000000000000100011 h
+0i
+1?
+1")
+b000000000000000000000000000000000100011 K
+b000000000000000000000000000000000100011 ".
+b0011 <
+b00000000000000000000000000000010 =
+1j
+b10 k
+b1111 l
+1m
+1n
+13
+1"!
+b10 N
+b10 "0
+b1111 O
+b1111 "1
+1P
+1"2
+1Q
+1"3
+b0001100000000000000000000010000010101 E
+b0xx010000010000000000000000000000000010010000001 B
+b001100011010000000000000000000010100011110011100 H
+b10 "8
+#25000
+1!
+1o
+b10 "7
+1"9
+1A
+0M
+1";
+1"=
+b11 "8
+0":
+#30000
+0!
+0o
+#35000
+1!
+1o
+b11 "7
+0"9
+0A
+1M
+1"<
+1"5
+b1111 |
+b1111 0
+1~
+12
+1":
+b00 "8
+#40000
+0!
+0o
+#45000
+1!
+1o
+b00 "7
+1"9
+1A
+0M
+b10 }
+b10 1
+0"=
+0"5
+b10 "8
+b0000 |
+b0000 0
+0~
+02
+0":
+#50000
+0!
+0o
+#55000
+1!
+1o
+b10 "7
+0"9
+0A
+1M
+b11 "8
+1":
+#60000
+0!
+0o
+#65000
+1!
+1o
+b11 "7
+1"9
+1A
+0M
+b1111 |
+b1111 0
+0":
+#70000
+0!
+0o
+#75000
+1!
+1o
+0"9
+0A
+1M
+1":
+#80000
+0!
+0o
+#85000
+1!
+1o
+1"9
+1A
+0M
+0":
+#90000
+0!
+0o
+#95000
+1!
+1o
+0"9
+0A
+1M
+1":
+#100000
+0!
+0o
+#105000
+1!
+1o
+1"9
+1A
+0M
+0":
+#110000
+0!
+0o
+#115000
+1!
+1o
+0"9
+0A
+1M
+1":

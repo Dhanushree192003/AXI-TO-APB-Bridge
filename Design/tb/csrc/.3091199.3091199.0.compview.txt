@@ -1,0 +1,9 @@
+{"vcs1":{"timestamp_begin":1773825059.165306272, "rt":0.72, "ut":0.25, "st":0.07}}
+{"vcselab":{"timestamp_begin":1773825059.937869669, "rt":0.50, "ut":0.24, "st":0.09}}
+{"link":{"timestamp_begin":1773825060.483146777, "rt":0.16, "ut":0.09, "st":0.03}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1773825058.808471859}
+{"VCS_COMP_START_TIME": 1773825058.808471859}
+{"VCS_COMP_END_TIME": 1773825060.690289055}
+{"VCS_USER_OPTIONS": "-sverilog ../rtl/pulse_sync.v ../rtl/AXI_slave.v ../rtl/sram.v ../rtl/dp_fifo.v ../rtl/fifo_sb.v ../rtl/sync_sram.v ../rtl/sync_fifo.v ../rtl/addr_cal.v ../rtl/arbiter.v ../rtl/apb_master_if.v ../rtl/apb_csr.v ../rtl/apb_slave_selector.v ../rtl/axi_2_apb_top.v axi_2_apb_top_tb.v"}
+{"vcs1": {"peak_mem": 3091631}}
+{"stitch_vcselab": {"peak_mem": 3091714}}

@@ -1,0 +1,2 @@
+create_clock -period 20 ms_axi_to_apb_clk_in
+

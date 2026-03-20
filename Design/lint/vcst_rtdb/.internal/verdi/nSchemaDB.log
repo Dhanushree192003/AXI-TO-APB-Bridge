@@ -1,0 +1,13 @@
+Info: MdmToNSchema, created
+Info: onNldmUpdate : 
+Info: checkDBComplete: false
+Info: Started, state = 0
+Info: Created thread 
+Info: reset()
+Info: onVerdiCompileFinish
+Info: onVerdiCompile : creating DB link 
+Info: kdb path = /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/lint/vcst_rtdb/.internal/design/axi_2_apb_top.exe.daidir/kdb.elab++/
+Info: Linking /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/lint/vcst_rtdb/.internal/design/axi_2_apb_top.exe.daidir/kdb.elab++/work.lib++/DebussyLib.lib++ to ../../../DebussyLib.lib++ 
+Info: Finish callback 
+Info: reset()
+Info: linkNovasLibsToDB

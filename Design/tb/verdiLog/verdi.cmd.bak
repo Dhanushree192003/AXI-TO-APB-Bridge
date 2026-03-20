@@ -1,0 +1,51 @@
+wvCreateWindow
+wvConvertFile -win $_nWave2 -o \
+           "/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/tb/waves.axi_apb_top.fsdb" \
+           "/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/tb/waves.axi_apb_top"
+wvSetPosition -win $_nWave2 {("G1" 0)}
+wvOpenFile -win $_nWave2 \
+           {/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/tb/waves.axi_apb_top.fsdb}
+wvSetPosition -win $_nWave2 {("G1" 0)}
+nMemSetPreference
+srcSetDisplayAttr -font {-fromGUI}
+srcSetDisplayAttr -annotFont {Helvetica 10}
+verdiSetActWin -dock widgetDock_MTB_SOURCE_TAB_1
+verdiSetActWin -win $_nWave2
+wvAddAllSignals -win $_nWave2
+wvSetPosition -win $_nWave2 {("G1" 0)}
+wvSetPosition -win $_nWave2 {("G1" 626)}
+wvSetPosition -win $_nWave2 {("G1" 626)}
+verdiDockWidgetMaximize -dock windowDock_nWave_2
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvSelectSignal -win $_nWave2 {( "G1" 25 )} 
+wvSelectSignal -win $_nWave2 {( "G1" 25 )} 
+wvSelectSignal -win $_nWave2 {( "G1" 25 )} 
+wvSetRadix -win $_nWave2 -format Bin
+wvSetCursor -win $_nWave2 329037.047872 -snap {("G1" 26)}
+wvSetCursor -win $_nWave2 329861.702128 -snap {("G1" 25)}
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1
+wvScrollDown -win $_nWave2 1

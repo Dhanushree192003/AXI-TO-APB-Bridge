@@ -1,0 +1,159 @@
+
+                                   VC Static 
+
+                 Version T-2022.06 for linux64 - May 30, 2022 
+
+                    Copyright (c) 2010 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+restore_session -level default
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+MasterSourceFile vc_lint.tcl
+#Liberty files are needed for logical and physical netlist designs
+set search_path "./"
+set link_library " "
+set_app_var enable_lint true
+configure_lint_setup -goal lint_rtl
+//analyze -verbose -format verilog "../../rtl/*"
+Error: unknown command '//analyze' (CMD-005)
+analyze -verbose -format verilog "../../rtl/*.v"
+[Info] DB_COPT044: Calling VCS: '$VCS_HOME/bin/vlogan  -kdb=common_elab /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/lint/vcst_rtdb/.internal/design/undef_vcs.v -Xvd_opts=-silent,+disable_message+C00373,-ssy,-ssv,-ssz -file /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/lint/vcst_rtdb/.internal/design/analyzeCmd1 -Xufe=parallel:incrdump  -full64 '.
+                         Chronologic VCS (TM)
+         Version T-2022.06_Full64 -- Fri Mar 20 19:05:36 2026
+
+                    Copyright (c) 1991 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/lint/vcst_rtdb/.internal/design/undef_vcs.v'
+
+Warning-[SFCORW] Source file cannot be opened
+  Source file "../../rtl/*.v" cannot be opened for reading due to 'No such 
+  file or directory'.
+  It will be skipped.
+  
+  
+
+CPU time: .123 seconds to compile
+analyze -verbose -format verilog  "../rtl/axi_2_apb_top.v  ../rtl/pulse_sync.v ../rtl/AXI_slave.v  ../rtl/sram.v ../rtl/dp_fifo.v ../rtl/fifo_sb.v ../../rtl/sync_2dff.v  ../rtl/addr_cal.v ../rtl/sync_fifo.v ../rtl/sync_sram.v ../rtl/arbiter.v ../rtl/apb_csr.v ../rtl/apb_master_if.v ../rtl/apb_slave_selector.v"     
+[Info] DB_COPT044: Calling VCS: '$VCS_HOME/bin/vlogan  -kdb=common_elab /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/lint/vcst_rtdb/.internal/design/undef_vcs.v -Xvd_opts=-silent,+disable_message+C00373,-ssy,-ssv,-ssz -file /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/lint/vcst_rtdb/.internal/design/analyzeCmd2 -Xufe=parallel:incrdump  -full64 '.
+                         Chronologic VCS (TM)
+         Version T-2022.06_Full64 -- Fri Mar 20 19:05:36 2026
+
+                    Copyright (c) 1991 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/lint/vcst_rtdb/.internal/design/undef_vcs.v'
+Parsing design file './../rtl/axi_2_apb_top.v'
+Parsing design file './../rtl/pulse_sync.v'
+Parsing design file './../rtl/AXI_slave.v'
+Parsing design file './../rtl/sram.v'
+Parsing design file './../rtl/dp_fifo.v'
+Parsing design file './../rtl/fifo_sb.v'
+
+Warning-[SFCORW] Source file cannot be opened
+  Source file "../../rtl/sync_2dff.v" cannot be opened for reading due to 'No 
+  such file or directory'.
+  It will be skipped.
+  
+  
+
+Parsing design file './../rtl/addr_cal.v'
+Parsing design file './../rtl/sync_fifo.v'
+Parsing design file './../rtl/sync_sram.v'
+Parsing design file './../rtl/arbiter.v'
+Parsing design file './../rtl/apb_csr.v'
+Parsing design file './../rtl/apb_master_if.v'
+Parsing design file './../rtl/apb_slave_selector.v'
+CPU time: .139 seconds to compile
+elaborate axi_2_apb_top
+Doing common elaboration 
+Final timescale is '1ps/1ps'
+Info: Invoking Simon...
+Info: Simon VCS Start
+Importing Symbol Libraries...
+=======================================================
+VCS CPU Time(s)     :0.12
+SIMON CPU Time(s)   :0.23
+SIMON Total Time(s) :0.07
+Peak Memory(MB)     :386
+=======================================================
+Info: Simon VCS Finished
+Info: Simon call complete 
+Info: Exiting after Simon Analysis 
+[Info] Loading Lint Language Checker starting
+
+Warning-[DB_CANT_LOAD] Invalid library file specified.
+  Invalid link library file specified. Cannot load link library './/'
+
+[Info] Loading Lint Language Checker Finished 
+  Failed to import the "default_u" library because the library files cannot be found in the library paths.
+---Any error or warning message, please refer to /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/lint/vcst_rtdb/verdi/elabcomLog/libCompiler.log---
+
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)
+# Gate Counts 
+Number of Flat Instances = 25144
+Number of Operator = 25144
+Number of Libcells = 0
+Number of Black-Box Instances = 0
+
+check_lint
+[Info] Running goal lint_rtl
+Inferring all potential clocks
+Inferring all potential resets
+eval {;}
+waive_lint -tag "STARC05-1.3.1.3" -add axi_2_apb_top
+report_lint -verbose -file axi_2_apb_top.txt
+

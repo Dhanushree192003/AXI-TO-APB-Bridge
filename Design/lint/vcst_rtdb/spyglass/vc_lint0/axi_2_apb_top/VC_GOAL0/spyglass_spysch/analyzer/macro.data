@@ -1,0 +1,14 @@
+22 serialization::archive 18 0 0 17030 0 0 0 0 13 0 2 1 0
+0 63 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/axi_2_apb_top.v 0 0 0 0 0 0 0 0 -1 2
+1 60 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/pulse_sync.v 0 0 0 0 -1 2
+2 59 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/AXI_slave.v 0 0 0 0 -1 2
+3 54 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sram.v 0 0 0 0 -1 2
+4 57 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/dp_fifo.v 0 0 0 0 -1 2
+5 57 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/fifo_sb.v 0 0 0 0 -1 2
+6 58 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/addr_cal.v 0 0 0 0 -1 2
+7 59 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sync_fifo.v 0 0 0 0 -1 2
+8 59 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sync_sram.v 0 0 0 0 -1 2
+9 57 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/arbiter.v 0 0 0 0 -1 2
+10 57 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_csr.v 0 0 0 0 -1 2
+11 63 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_master_if.v 0 0 0 0 -1 2
+12 68 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_slave_selector.v 0 0 0 0 -1 0 0 13 0 0 0 59 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/AXI_slave.v 2 2 58 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/addr_cal.v 2 6 57 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_csr.v 2 10 63 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_master_if.v 2 11 68 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_slave_selector.v 2 12 57 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/arbiter.v 2 9 63 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/axi_2_apb_top.v 2 0 57 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/dp_fifo.v 2 4 57 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/fifo_sb.v 2 5 60 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/pulse_sync.v 2 1 54 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sram.v 2 3 59 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sync_fifo.v 2 7 59 /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sync_sram.v 2 8 0 0 0 0

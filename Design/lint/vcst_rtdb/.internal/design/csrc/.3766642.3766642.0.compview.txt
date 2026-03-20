@@ -1,0 +1,5 @@
+{"comelab":{"timestamp_begin":1774013737.862052479, "rt":2.49, "ut":0.75, "st":0.96}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1774013737.281881408}
+{"VCS_COMP_START_TIME": 1774013737.281881408}
+{"VCS_COMP_END_TIME": 1774013740.424746205}
+{"VCS_USER_OPTIONS": "-file /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/lint/vcst_rtdb/.internal/design/elaborateCmd -Xvcstatic_extns=0x4 -Xvcstatic_extns=0x100 +warn=noSM_CCE -suppress=SM_BB_LIST -suppress=SM_UM_LIST -kdb=common_elab -Xufe=parallel:incrdump +warn=noKDB-ELAB-E -verdi_opts -logdir /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/lint/vcst_rtdb/verdi/elabcomLog  -Xvd_opts=,-ssy,-ssv,-ssz,-silent,+disable_message+C00373,-rcFile,/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/lint/vcst_rtdb/verdi/elabcom.rc -full64"}

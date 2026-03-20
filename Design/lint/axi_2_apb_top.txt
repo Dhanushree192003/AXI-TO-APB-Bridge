@@ -1,0 +1,512 @@
+
+  -----------------------------------------------------------------------------
+  Report Summary
+  -----------------------------------------------------------------------------
+  Product Info
+    Name    : VC Static Master Shell
+    Version : T-2022.06 -- May 30, 2022
+
+  Report Info
+    Created : Mar 20, 2026  19:05:46
+
+    TopLevelModule: axi_2_apb_top
+
+  -----------------------------------------------------------------------------
+  Management Summary
+  -----------------------------------------------------------------------------
+  Stage             Family      Fatals    Errors  Warnings     Infos    Waived
+  -----             --------  --------  --------  --------  --------  --------
+  LANGUAGE_CHECK    CODING           0         0         0         1         0
+  STRUCTURAL_CHECK  CODING           0         0         0        42         1
+  -----             --------  --------  --------  --------  --------  --------
+  Total                              0         0         0        43         1
+
+
+  -----------------------------------------------------------------------------
+  Tree Summary
+  -----------------------------------------------------------------------------
+  Severity  Stage             Tag                  Count      Waived
+  --------  -----             -------------------  -----  ----------
+  warning   STRUCTURAL_CHECK  STARC05-1.3.1.3          0           1
+  info      LANGUAGE_CHECK    ReportPortInfo-ML        1           0
+  info      STRUCTURAL_CHECK  RegInputOutput-ML       42           0
+  --------  -----             -------------------  -----  ----------
+  Total                                               43           1
+
+
+
+  -----------------------------------------------------------------------------
+  RegInputOutput-ML  (42 infos/0 waived)
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:4
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 32
+  Statement           : 	        input Wlast_i,Wvalid_i,
+  Signal              : Wvalid_i
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:16
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 60
+  Statement           : 	output [AW-1:0] paddr_o,
+  Signal              : paddr_o[31:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:37
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 35
+  Statement           : 	        output [IW-1:0] Bid_o,
+  Signal              : Bid_o[3:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:26
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 31
+  Statement           :          input [(DW/8)-1:0] Wstrb_i,
+  Signal              : Wstrb_i[3:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:12
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 21
+  Statement           : 	        input [IW-1:0] Awid_i,
+  Signal              : Awid_i[3:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:42
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 64
+  Statement           : 	input [DW-1:0] prdata_i_0,prdata_i_1,prdata_i_2,prdata_i_3,prdata_i_4,prdata_i_5,prdata_i_6,prdata_i_7,prdata_i_8,prdata_i_9);
+  Signal              : prdata_i_0[31:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:27
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 62
+  Statement           : 	output [(DW/8)-1:0] pstrb_o,
+  Signal              : pstrb_o[3:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:41
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 25
+  Statement           : 	        input [1:0] Awburst_i,
+  Signal              : Awburst_i[1:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:33
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 64
+  Statement           : 	input [DW-1:0] prdata_i_0,prdata_i_1,prdata_i_2,prdata_i_3,prdata_i_4,prdata_i_5,prdata_i_6,prdata_i_7,prdata_i_8,prdata_i_9);
+  Signal              : prdata_i_5[31:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:28
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 44
+  Statement           :   input [1:0] Arburst_i,
+  Signal              : Arburst_i[1:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:5
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 37
+  Statement           : 	        output Bvalid_o,
+  Signal              : Bvalid_o
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:13
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 64
+  Statement           : 	input [DW-1:0] prdata_i_0,prdata_i_1,prdata_i_2,prdata_i_3,prdata_i_4,prdata_i_5,prdata_i_6,prdata_i_7,prdata_i_8,prdata_i_9);
+  Signal              : prdata_i_3[31:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:43
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 61
+  Statement           : 	output [DW-1:0] pwdata_o,
+  Signal              : pwdata_o[31:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:30
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 64
+  Statement           : 	input [DW-1:0] prdata_i_0,prdata_i_1,prdata_i_2,prdata_i_3,prdata_i_4,prdata_i_5,prdata_i_6,prdata_i_7,prdata_i_8,prdata_i_9);
+  Signal              : prdata_i_9[31:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:8
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 52
+  Statement           : 	 input Rready_i,
+  Signal              : Rready_i
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:25
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 40
+  Statement           : 	  input [IW-1:0] Arid_i,
+  Signal              : Arid_i[3:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:3
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 32
+  Statement           : 	        input Wlast_i,Wvalid_i,
+  Signal              : Wlast_i
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:35
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 45
+  Statement           : 	 input [2:0] Arprot_i,
+  Signal              : Arprot_i[2:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:10
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 58
+  Statement           : 	output pwrite_o,penable_o,
+  Signal              : pwrite_o
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:29
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 22
+  Statement           : 	        input [AW-1:0] Awaddr_i,
+  Signal              : Awaddr_i[31:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:20
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 24
+  Statement           : 	        input [2:0] Awsize_i,
+  Signal              : Awsize_i[2:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:7
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 46
+  Statement           : 	 input Arvalid_i,
+  Signal              : Arvalid_i
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:34
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 63
+  Statement           : 	input [9:0] pslverr_i,pready_i,
+  Signal              : pready_i[9:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:2
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 27
+  Statement           : 	        input Awvalid_i,
+  Signal              : Awvalid_i
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:19
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 43
+  Statement           : 	 input [2:0] Arsize_i,
+  Signal              : Arsize_i[2:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:36
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 26
+  Statement           : 	        input [2:0] Awprot_i,
+  Signal              : Awprot_i[2:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:17
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 64
+  Statement           : 	input [DW-1:0] prdata_i_0,prdata_i_1,prdata_i_2,prdata_i_3,prdata_i_4,prdata_i_5,prdata_i_6,prdata_i_7,prdata_i_8,prdata_i_9);
+  Signal              : prdata_i_1[31:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:9
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 53
+  Statement           : 	 output Rlast_o,
+  Signal              : Rlast_o
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:38
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 57
+  Statement           : 	output [9:0] Pselx_o,
+  Signal              : Pselx_o[9:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:18
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 64
+  Statement           : 	input [DW-1:0] prdata_i_0,prdata_i_1,prdata_i_2,prdata_i_3,prdata_i_4,prdata_i_5,prdata_i_6,prdata_i_7,prdata_i_8,prdata_i_9);
+  Signal              : prdata_i_8[31:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:15
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 41
+  Statement           : 	input [AW-1:0] Araddr_i,
+  Signal              : Araddr_i[31:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:24
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 23
+  Statement           : 	        input [LW-1:0] Awlen_i,
+  Signal              : Awlen_i[3:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:14
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 42
+  Statement           : 	 input [LW-1:0] Arlen_i,
+  Signal              : Arlen_i[3:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:31
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 30
+  Statement           : 	        input [DW-1:0] Wdata_i,
+  Signal              : Wdata_i[31:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:21
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 64
+  Statement           : 	input [DW-1:0] prdata_i_0,prdata_i_1,prdata_i_2,prdata_i_3,prdata_i_4,prdata_i_5,prdata_i_6,prdata_i_7,prdata_i_8,prdata_i_9);
+  Signal              : prdata_i_6[31:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:39
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 59
+  Statement           : 	output [2:0] pprot_o,
+  Signal              : pprot_o[2:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:6
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 38
+  Statement           : 	        input Bready_i,
+  Signal              : Bready_i
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:22
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 64
+  Statement           : 	input [DW-1:0] prdata_i_0,prdata_i_1,prdata_i_2,prdata_i_3,prdata_i_4,prdata_i_5,prdata_i_6,prdata_i_7,prdata_i_8,prdata_i_9);
+  Signal              : prdata_i_4[31:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:40
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 63
+  Statement           : 	input [9:0] pslverr_i,pready_i,
+  Signal              : pslverr_i[9:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:32
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 64
+  Statement           : 	input [DW-1:0] prdata_i_0,prdata_i_1,prdata_i_2,prdata_i_3,prdata_i_4,prdata_i_5,prdata_i_6,prdata_i_7,prdata_i_8,prdata_i_9);
+  Signal              : prdata_i_2[31:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:23
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 64
+  Statement           : 	input [DW-1:0] prdata_i_0,prdata_i_1,prdata_i_2,prdata_i_3,prdata_i_4,prdata_i_5,prdata_i_6,prdata_i_7,prdata_i_8,prdata_i_9);
+  Signal              : prdata_i_7[31:0]
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:11
+  Goal                : lint_rtl
+  FileName            : ./../rtl/axi_2_apb_top.v
+  LineNumber          : 58
+  Statement           : 	output pwrite_o,penable_o,
+  Signal              : penable_o
+  Module              : axi_2_apb_top
+  DesignObjHierarchy  : axi_2_apb_top
+
+  -----------------------------------------------------------------------------
+  ReportPortInfo-ML  (1 info/0 waived)
+  -----------------------------------------------------------------------------
+  Tag           : ReportPortInfo-ML
+  Description   : Port Information for top design unit has been generated. For details see report ReportPortInfo.rpt
+  Violation     : Lint:44
+  Goal          : lint_rtl
+  FileName      : /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/lint/vcst_rtdb/spyglass/vc_lint0/axi_2_apb_top/VC_GOAL0/spyglass_reports/morelint/ReportPortInfo
+  LineNumber    : 1
+  Statement     : #     Comment          : Report Top Level Module Port Info

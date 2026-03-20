@@ -1,0 +1,13 @@
+./../rtl/axi_2_apb_top.v
+./../rtl/pulse_sync.v
+./../rtl/AXI_slave.v
+./../rtl/sram.v
+./../rtl/dp_fifo.v
+./../rtl/fifo_sb.v
+./../rtl/addr_cal.v
+./../rtl/sync_fifo.v
+./../rtl/sync_sram.v
+./../rtl/arbiter.v
+./../rtl/apb_csr.v
+./../rtl/apb_master_if.v
+./../rtl/apb_slave_selector.v

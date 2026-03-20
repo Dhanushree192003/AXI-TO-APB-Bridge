@@ -1,0 +1,236 @@
+###############################################################
+ # This report contains names of design units along with parameter
+ # values and self instances.
+ # Some parameters may have more than one possible values for that
+ # design unit, values will be unique for instances. It is indicated as
+ # "Multiple Values".
+ # In some cases instance count shown may be less than actual instance
+ # count in the design due to optimizations. It is indicated as
+ # "Optimized".
+###############################################################
+
+
+Design Unit Name: 'axi_2_apb_top', (./../rtl/axi_2_apb_top.v:2)
+    Parameters (Total 16)
+        AW = 32  (default: 32)
+        DW = 32  (default: 32)
+        LW = 4  (default: 4)
+        IW = 4  (default: 4)
+        SLAVE0_BASE_ADDR = 32'h40000000  (default: 32'h40000000)
+        SLAVE1_BASE_ADDR = 32'h40001000  (default: 32'h40001000)
+        SLAVE2_BASE_ADDR = 32'h40002000  (default: 32'h40002000)
+        SLAVE3_BASE_ADDR = 32'h40003000  (default: 32'h40003000)
+        SLAVE4_BASE_ADDR = 32'h40004000  (default: 32'h40004000)
+        SLAVE5_BASE_ADDR = 32'h40005000  (default: 32'h40005000)
+        SLAVE6_BASE_ADDR = 32'h40006000  (default: 32'h40006000)
+        SLAVE7_BASE_ADDR = 32'h40007000  (default: 32'h40007000)
+        SLAVE8_BASE_ADDR = 32'h40008000  (default: 32'h40008000)
+        SLAVE9_BASE_ADDR = 32'h40009000  (default: 32'h40009000)
+        SLAVE10_BASE_ADDR = 32'h4000A000  (default: 32'h4000A000)
+        OFFSET_ADDR = 32'h00000FFF  (default: 32'h00000FFF)
+    Instances (Total: 0)
+=============================================
+
+
+Design Unit Name: 'AXI_slave', (./../rtl/AXI_slave.v:2)
+    Parameters (Total 10)
+        AW = 32  (default: 32)
+        DW = 32  (default: 32)
+        IW = 4  (default: 4)
+        LW = 4  (default: 4)
+        wr_idle = 2'b00  (default: 2'b00)
+        wr_iresp = 2'b01  (default: 2'b01)
+        wr_wresp = 2'b10  (default: 2'b10)
+        wr_mresp = 2'b11  (default: 2'b11)
+        rr_idle = 1'b0  (default: 1'b0)
+        rr_resp_mc = 1'b1  (default: 1'b1)
+    Instances (Total 1)
+        axi_2_apb_top/AXI_SLAVE_DUT
+=============================================
+
+
+Design Unit Name: 'pulse_sync', (./../rtl/pulse_sync.v:2)
+    Parameters (Total 0)
+    Instances (Total 3)(Optimized)
+        axi_2_apb_top/AXI_SLAVE_DUT/pulse_sync_u_mstr_wr_2_axi
+        axi_2_apb_top/ADDR_CAL_DUT/WPULSE_SYNC_DUT
+        axi_2_apb_top/ADDR_CAL_DUT/RPULSE_SYNC_DUT
+=============================================
+
+
+Design Unit Name: 'fifo_sb', (./../rtl/fifo_sb.v:2)
+    Parameters (Total 4)
+        AW = 32  (default: 32)
+        DW = 32  (default: 32)
+        IW = 4  (default: 4)
+        LW = 4  (default: 4)
+    Instances (Total 1)
+        axi_2_apb_top/FIFO_SB_DUT
+=============================================
+
+
+Design Unit Name: 'dp_fifo', (./../rtl/dp_fifo.v:2)
+    Parameters (Total 2)
+        AW = 2  (default: 3)
+        DW = 48  (default: 8)
+    Instances (Total 2)
+        axi_2_apb_top/FIFO_SB_DUT/wa_fifo
+        axi_2_apb_top/FIFO_SB_DUT/ra_fifo
+=============================================
+
+
+Design Unit Name: 'dp_fifo', (./../rtl/dp_fifo.v:2)
+    Parameters (Total 2)
+        AW = 6  (default: 3)
+        DW = 37  (default: 8)
+    Instances (Total 1)
+        axi_2_apb_top/FIFO_SB_DUT/wd_fifo
+=============================================
+
+
+Design Unit Name: 'dp_fifo', (./../rtl/dp_fifo.v:2)
+    Parameters (Total 2)
+        AW = 6  (default: 3)
+        DW = 39  (default: 8)
+    Instances (Total 1)
+        axi_2_apb_top/FIFO_SB_DUT/rd_fifo
+=============================================
+
+
+Design Unit Name: 'sram', (./../rtl/sram.v:2)
+    Parameters (Total 2)
+        AW = 2  (default: 32)
+        DW = 48  (default: 32)
+    Instances (Total 2)
+        axi_2_apb_top/FIFO_SB_DUT/wa_fifo/DUT
+        axi_2_apb_top/FIFO_SB_DUT/ra_fifo/DUT
+=============================================
+
+
+Design Unit Name: 'sram', (./../rtl/sram.v:2)
+    Parameters (Total 2)
+        AW = 6  (default: 32)
+        DW = 37  (default: 32)
+    Instances (Total 1)
+        axi_2_apb_top/FIFO_SB_DUT/wd_fifo/DUT
+=============================================
+
+
+Design Unit Name: 'sram', (./../rtl/sram.v:2)
+    Parameters (Total 2)
+        AW = 6  (default: 32)
+        DW = 39  (default: 32)
+    Instances (Total 1)
+        axi_2_apb_top/FIFO_SB_DUT/rd_fifo/DUT
+=============================================
+
+
+Design Unit Name: 'addr_cal', (./../rtl/addr_cal.v:2)
+    Parameters (Total 4)
+        AW = 32  (default: 32)
+        DW = 32  (default: 32)
+        IW = 4  (default: 4)
+        LW = 4  (default: 4)
+    Instances (Total 1)
+        axi_2_apb_top/ADDR_CAL_DUT
+=============================================
+
+
+Design Unit Name: 'sync_fifo', (./../rtl/sync_fifo.v:2)
+    Parameters (Total 4)
+        AW = 6  (default: 3)
+        DW = 43  (default: 8)
+        DEPTH = 64
+        ALMOST_FULL = 61
+    Instances (Total 2)
+        axi_2_apb_top/ADDR_CAL_DUT/sync_fifo_write_addr
+        axi_2_apb_top/ADDR_CAL_DUT/sync_fifo_read_addr
+=============================================
+
+
+Design Unit Name: 'sync_sram', (./../rtl/sync_sram.v:2)
+    Parameters (Total 3)
+        AW = 6  (default: 3)
+        DW = 43  (default: 8)
+        DEPTH = 64  (default: 8)
+    Instances (Total 2)
+        axi_2_apb_top/ADDR_CAL_DUT/sync_fifo_write_addr/DUT
+        axi_2_apb_top/ADDR_CAL_DUT/sync_fifo_read_addr/DUT
+=============================================
+
+
+Design Unit Name: 'apb_csr', (./../rtl/apb_csr.v:2)
+    Parameters (Total 8)
+        AW = 32  (default: 32)
+        DW = 32  (default: 32)
+        IW = 4  (default: 4)
+        LW = 4  (default: 4)
+        register_addr = 32'h4000A000  (default: 32'h4000a000)
+        IDLE = 2'b00  (default: 2'b00)
+        SETUP = 2'b01  (default: 2'b01)
+        ENABLE = 2'b10  (default: 2'b10)
+    Instances (Total 1)
+        axi_2_apb_top/APB_CSR_DUT
+=============================================
+
+
+Design Unit Name: 'apb_master_if', (./../rtl/apb_master_if.v:2)
+    Parameters (Total 9)
+        AW = 32  (default: 32)
+        DW = 32  (default: 32)
+        LW = 4  (default: 4)
+        IW = 4  (default: 4)
+        IDLE = 3'b000  (default: 3'b000)
+        W_SETUP = 3'b001  (default: 3'b001)
+        W_ACTIVE = 3'b010  (default: 3'b010)
+        R_SETUP = 3'b011  (default: 3'b011)
+        R_ACTIVE = 3'b100  (default: 3'b100)
+    Instances (Total 1)
+        axi_2_apb_top/APB_MASTER_DUT
+=============================================
+
+
+Design Unit Name: 'arbiter', (./../rtl/arbiter.v:2)
+    Parameters (Total 5)
+        IDLE = 3'b000  (default: 3'b000)
+        RWAIT = 3'b001  (default: 3'b001)
+        RSTART = 3'b010  (default: 3'b010)
+        WWAIT = 3'b011  (default: 3'b011)
+        WSTART = 3'b100  (default: 3'b100)
+    Instances (Total 1)(Optimized)
+        axi_2_apb_top/APB_MASTER_DUT/ARBITER_DUT
+=============================================
+
+
+Design Unit Name: 'sync_2dff', (./../rtl/arbiter.v:280)
+    Parameters (Total 1)
+        DW = 1  (default: 1)
+    Instances (Total 2)(Optimized)
+        axi_2_apb_top/APB_MASTER_DUT/ARBITER_DUT/rd_temp_dut
+        axi_2_apb_top/APB_MASTER_DUT/ARBITER_DUT/wr_temp_dut
+=============================================
+
+
+Design Unit Name: 'apb_slave_selector', (./../rtl/apb_slave_selector.v:2)
+    Parameters (Total 16)
+        AW = 32  (default: 32)
+        DW = 32  (default: 32)
+        IW = 4  (default: 4)
+        LW = 4  (default: 4)
+        SLAVE0_BASE_ADDR = 32'h40000000  (default: 32'h40000000)
+        SLAVE1_BASE_ADDR = 32'h40001000  (default: 32'h40001000)
+        SLAVE2_BASE_ADDR = 32'h40002000  (default: 32'h40002000)
+        SLAVE3_BASE_ADDR = 32'h40003000  (default: 32'h40003000)
+        SLAVE4_BASE_ADDR = 32'h40004000  (default: 32'h40004000)
+        SLAVE5_BASE_ADDR = 32'h40005000  (default: 32'h40005000)
+        SLAVE6_BASE_ADDR = 32'h40006000  (default: 32'h40006000)
+        SLAVE7_BASE_ADDR = 32'h40007000  (default: 32'h40007000)
+        SLAVE8_BASE_ADDR = 32'h40008000  (default: 32'h40008000)
+        SLAVE9_BASE_ADDR = 32'h40009000  (default: 32'h40009000)
+        SLAVE10_BASE_ADDR = 32'h4000A000  (default: 32'h4000A000)
+        OFFSET_ADDR = 32'h00000FFF  (default: 32'h00000FFF)
+    Instances (Total 1)
+        axi_2_apb_top/APB_SLAVE_SELECTOR_DUT
+=============================================
+
+

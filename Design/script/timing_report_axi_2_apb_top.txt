@@ -1,0 +1,64 @@
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=2,DW=48". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=6,DW=37". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=6,DW=39". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'sync_fifo' instantiated from design 'addr_cal' with
+	the parameters "AW=6,DW=43". (HDL-193)
+Warning: Cannot find the design 'sync_fifo' in the library 'WORK'. (LBR-1)
+Warning: Unable to resolve reference 'dp_fifo' in 'fifo_sb'. (LINK-5)
+Warning: Unable to resolve reference 'sync_fifo' in 'addr_cal'. (LINK-5)
+Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : axi_2_apb_top
+Version: T-2022.03-SP4
+Date   : Fri Mar 20 19:00:22 2026
+****************************************
+
+Operating Conditions: nom_pvt   Library: lsi_10k
+Wire Load Model Mode: top
+
+  Startpoint: APB_MASTER_DUT/state_reg[2]
+              (rising edge-triggered flip-flop)
+  Endpoint: Pselx_o[0] (output port)
+  Path Group: (none)
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  APB_MASTER_DUT/state_reg[2]/CP (FD2)                    0.00       0.00 r
+  APB_MASTER_DUT/state_reg[2]/Q (FD2)                     1.53       1.53 f
+  APB_MASTER_DUT/U3/Z (NR2)                               1.59       3.11 r
+  APB_MASTER_DUT/U4/Z (ND2)                               0.47       3.58 f
+  APB_MASTER_DUT/U10/Z (AN2P)                             2.12       5.71 f
+  APB_MASTER_DUT/U11/Z (IVP)                              3.04       8.75 r
+  APB_MASTER_DUT/U146/Z (ND2)                             0.22       8.96 f
+  APB_MASTER_DUT/U148/Z (ND2)                             0.78       9.74 r
+  APB_MASTER_DUT/PADDR[30] (apb_master_if)                0.00       9.74 r
+  APB_SLAVE_SELECTOR_DUT/PADDR[30] (apb_slave_selector)
+                                                          0.00       9.74 r
+  APB_SLAVE_SELECTOR_DUT/U6/Z (IVP)                       0.23       9.96 f
+  APB_SLAVE_SELECTOR_DUT/U7/Z (NR4)                       1.58      11.55 r
+  APB_SLAVE_SELECTOR_DUT/U8/Z (AN4P)                      1.39      12.93 r
+  APB_SLAVE_SELECTOR_DUT/U9/Z (ND2)                       0.22      13.15 f
+  APB_SLAVE_SELECTOR_DUT/U10/Z (NR2)                      1.07      14.22 r
+  APB_SLAVE_SELECTOR_DUT/U12/Z (ND2)                      0.47      14.69 f
+  APB_SLAVE_SELECTOR_DUT/U26/Z (NR2)                      9.87      24.56 r
+  APB_SLAVE_SELECTOR_DUT/psel[0] (apb_slave_selector)     0.00      24.56 r
+  Pselx_o[0] (out)                                        0.00      24.56 r
+  data arrival time                                                 24.56
+  --------------------------------------------------------------------------
+  (Path is unconstrained)
+
+
+1

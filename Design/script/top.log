@@ -1,0 +1,1507 @@
+
+                           Design Compiler Graphical 
+                                 DC Ultra (TM)
+                                  DFTMAX (TM)
+                              Power Compiler (TM)
+                                 DesignWare (R)
+                                 DC Expert (TM)
+                               Design Vision (TM)
+                               HDL Compiler (TM)
+                               VHDL Compiler (TM)
+                                  DFT Compiler
+                               Design Compiler(R)
+
+               Version T-2022.03-SP4 for linux64 - Aug 24, 2022 
+
+                    Copyright (c) 1988 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+Initializing...
+remove_design -all
+1
+#set search_path {../../lib}
+set search_path{/home/cda/eda/SYNOPSYS/Design_compiler/syn/T_2022.03_SP4/libraries/syn}
+Error: can't read "search_path{/home/cda/eda/SYNOPSYS/Design_compiler/syn/T_2022.03_SP4/libraries/syn}": no such variable
+	Use error_info for more info. (CMD-013)
+set target_library {lsi_10k.db}
+lsi_10k.db
+set link_library "* lsi_10k.db"
+* lsi_10k.db
+#analyze -format verilog {../../rtl/sram.v ../../rtl/dp_fifo.v ../../rtl/sync_fifo.v ../../rtl/sync_sram.v ../../rtl/fifo_sb.v ../../rtl/apb_csr.v ../../rtl/AXI_slave.v ../../rtl/apb_master_if.v ../../rtl/addr_cal.v ../../rtl/arbiter.v ../../rtl/apb_slave_selector.v ../../rtl/axi_2_apb_top.v ../../rtl/pulse_sync.v ../../rtl/sync_2dff.v }
+read_Verilog ../rtl/sram.v
+Loading db file '/home/cad/eda/SYNOPSYS/Design_Compiler_2022.03/syn/T-2022.03-SP4/libraries/syn/lsi_10k.db'
+Loading db file '/home/cad/eda/SYNOPSYS/Design_Compiler_2022.03/syn/T-2022.03-SP4/libraries/syn/gtech.db'
+Loading db file '/home/cad/eda/SYNOPSYS/Design_Compiler_2022.03/syn/T-2022.03-SP4/libraries/syn/standard.sldb'
+  Loading link library 'lsi_10k'
+  Loading link library 'gtech'
+Loading verilog file '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sram.v'
+Detecting input file type automatically (-rtl or -netlist).
+Reading with Presto HDL Compiler (equivalent to -rtl option).
+Running PRESTO HDLC
+Compiling source file /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sram.v
+
+Inferred memory devices in process
+	in routine sram line 10 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sram.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|       mem_reg       | Flip-flop |  64   |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine sram line 18 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sram.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      rdata_reg      | Flip-flop |  32   |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Current design is now '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sram.db:sram'
+Loaded 1 design.
+Current design is 'sram'.
+sram
+read_Verilog ../rtl/dp_fifo.v
+Loading verilog file '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/dp_fifo.v'
+Detecting input file type automatically (-rtl or -netlist).
+Reading with Presto HDL Compiler (equivalent to -rtl option).
+Running PRESTO HDLC
+Compiling source file /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/dp_fifo.v
+
+Inferred memory devices in process
+	in routine dp_fifo line 30 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/dp_fifo.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|    wp_binary_reg    | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine dp_fifo line 47 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/dp_fifo.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     wp_gray_reg     | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine dp_fifo line 66 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/dp_fifo.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|    rp_binary_reg    | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine dp_fifo line 83 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/dp_fifo.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     rp_gray_reg     | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine dp_fifo line 100 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/dp_fifo.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     wp_meta_reg     | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+|   wp_sync_2r_reg    | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine dp_fifo line 116 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/dp_fifo.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     rp_meta_reg     | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+|   rp_sync_2w_reg    | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine dp_fifo line 136 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/dp_fifo.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      full_reg       | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine dp_fifo line 146 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/dp_fifo.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      empty_reg      | Flip-flop |   1   |  N  | N  | N  | Y  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Current design is now '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/dp_fifo.db:dp_fifo'
+Loaded 1 design.
+Current design is 'dp_fifo'.
+dp_fifo
+read_Verilog ../rtl/sync_fifo.v
+Loading verilog file '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sync_fifo.v'
+Detecting input file type automatically (-rtl or -netlist).
+Reading with Presto HDL Compiler (equivalent to -rtl option).
+Running PRESTO HDLC
+Compiling source file /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sync_fifo.v
+Warning:  /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sync_fifo.v:10: Parameter keyword used in local parameter declaration. (VER-329)
+
+Inferred memory devices in process
+	in routine sync_fifo line 31 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sync_fifo.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     wr_ptr_reg      | Flip-flop |   3   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine sync_fifo line 48 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sync_fifo.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     rd_ptr_reg      | Flip-flop |   3   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine sync_fifo line 63 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sync_fifo.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|    fifo_ptr_reg     | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Current design is now '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sync_fifo.db:sync_fifo'
+Loaded 1 design.
+Current design is 'sync_fifo'.
+sync_fifo
+read_Verilog ../rtl/sync_sram.v
+Loading verilog file '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sync_sram.v'
+Detecting input file type automatically (-rtl or -netlist).
+Reading with Presto HDL Compiler (equivalent to -rtl option).
+Running PRESTO HDLC
+Compiling source file /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sync_sram.v
+
+Inferred memory devices in process
+	in routine sync_sram line 10 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sync_sram.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|       mem_reg       | Flip-flop |  64   |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine sync_sram line 18 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sync_sram.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      rdata_reg      | Flip-flop |   8   |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+Statistics for MUX_OPs
+======================================================
+| block name/line  | Inputs | Outputs | # sel inputs |
+======================================================
+|   sync_sram/15   |   8    |    8    |      3       |
+|   sync_sram/21   |   8    |    8    |      3       |
+======================================================
+Presto compilation completed successfully.
+Current design is now '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sync_sram.db:sync_sram'
+Loaded 1 design.
+Current design is 'sync_sram'.
+sync_sram
+read_Verilog ../rtl/fifo_sb.v
+Loading verilog file '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/fifo_sb.v'
+Detecting input file type automatically (-rtl or -netlist).
+Reading with Presto HDL Compiler (equivalent to -rtl option).
+Running PRESTO HDLC
+Compiling source file /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/fifo_sb.v
+Presto compilation completed successfully.
+Current design is now '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/fifo_sb.db:fifo_sb'
+Loaded 1 design.
+Current design is 'fifo_sb'.
+fifo_sb
+read_Verilog ../rtl/apb_csr.v
+Loading verilog file '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_csr.v'
+Detecting input file type automatically (-rtl or -netlist).
+Reading with Presto HDL Compiler (equivalent to -rtl option).
+Running PRESTO HDLC
+Compiling source file /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_csr.v
+Warning:  /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_csr.v:25: Parameter keyword used in local parameter declaration. (VER-329)
+
+Statistics for case statements in always block at line 37 in file
+	'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_csr.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            40            |    auto/auto     |
+===============================================
+
+Inferred memory devices in process
+	in routine apb_csr line 29 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_csr.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      state_reg      | Flip-flop |   2   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine apb_csr line 75 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_csr.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|       csr_reg       | Flip-flop |  32   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Current design is now '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_csr.db:apb_csr'
+Loaded 1 design.
+Current design is 'apb_csr'.
+apb_csr
+read_Verilog ../rtl/AXI_slave.v
+Loading verilog file '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/AXI_slave.v'
+Detecting input file type automatically (-rtl or -netlist).
+Reading with Presto HDL Compiler (equivalent to -rtl option).
+Running PRESTO HDLC
+Compiling source file /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/AXI_slave.v
+Warning:  /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/AXI_slave.v:112: Parameter keyword used in local parameter declaration. (VER-329)
+Warning:  /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/AXI_slave.v:126: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/AXI_slave.v:173: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+
+Statistics for case statements in always block at line 123 in file
+	'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/AXI_slave.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           126            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 170 in file
+	'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/AXI_slave.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           173            |    auto/auto     |
+===============================================
+
+Inferred memory devices in process
+	in routine AXI_slave line 115 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/AXI_slave.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|    wr_state_reg     | Flip-flop |   2   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine AXI_slave line 162 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/AXI_slave.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     r_state_reg     | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine AXI_slave line 194 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/AXI_slave.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+| w_axi_addr_vld_reg  | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine AXI_slave line 204 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/AXI_slave.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      Bresp_reg      | Flip-flop |   2   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Current design is now '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/AXI_slave.db:AXI_slave'
+Loaded 1 design.
+Current design is 'AXI_slave'.
+AXI_slave
+read_Verilog ../rtl/apb_master_if.v
+Loading verilog file '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_master_if.v'
+Detecting input file type automatically (-rtl or -netlist).
+Reading with Presto HDL Compiler (equivalent to -rtl option).
+Running PRESTO HDLC
+Compiling source file /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_master_if.v
+Warning:  /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_master_if.v:111: Parameter keyword used in local parameter declaration. (VER-329)
+
+Statistics for case statements in always block at line 123 in file
+	'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_master_if.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           126            |    auto/auto     |
+===============================================
+
+Inferred memory devices in process
+	in routine apb_master_if line 115 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_master_if.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      state_reg      | Flip-flop |   3   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine apb_master_if line 178 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_master_if.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|    wr_2_axi_reg     | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine apb_master_if line 187 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_master_if.v'.
+================================================================================
+|    Register Name     |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+================================================================================
+| wr_resp_id_2_axi_reg | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+================================================================================
+
+Inferred memory devices in process
+	in routine apb_master_if line 201 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_master_if.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|       err_reg       | Flip-flop |  17   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     w_count_reg     | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+|      d_err_reg      | Flip-flop |  17   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     dec_err_reg     | Flip-flop |  17   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     pslverr_reg     | Flip-flop |  17   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine apb_master_if line 264 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_master_if.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     r_count_reg     | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Current design is now '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_master_if.db:apb_master_if'
+Loaded 1 design.
+Current design is 'apb_master_if'.
+apb_master_if
+read_Verilog ../rtl/arbiter.v 
+Loading verilog file '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/arbiter.v'
+Detecting input file type automatically (-rtl or -netlist).
+Reading with Presto HDL Compiler (equivalent to -rtl option).
+Running PRESTO HDLC
+Compiling source file /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/arbiter.v
+
+Statistics for case statements in always block at line 116 in file
+	'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/arbiter.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           118            |    auto/auto     |
+===============================================
+
+Inferred memory devices in process
+	in routine arbiter line 108 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/arbiter.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      state_reg      | Flip-flop |   3   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine arbiter line 169 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/arbiter.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     ratio_r_reg     | Flip-flop |   3   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine arbiter line 183 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/arbiter.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     cmd_cnt_reg     | Flip-flop |   3   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine sync_2dff line 289 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/arbiter.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|       q1_reg        | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|        q_reg        | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Current design is now '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/arbiter.db:arbiter'
+Loaded 2 designs.
+Current design is 'arbiter'.
+arbiter sync_2dff
+read_Verilog ../rtl/apb_slave_selector.v
+Loading verilog file '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_slave_selector.v'
+Detecting input file type automatically (-rtl or -netlist).
+Reading with Presto HDL Compiler (equivalent to -rtl option).
+Running PRESTO HDLC
+Compiling source file /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_slave_selector.v
+
+Statistics for case statements in always block at line 47 in file
+	'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_slave_selector.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            51            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 71 in file
+	'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_slave_selector.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            73            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 96 in file
+	'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_slave_selector.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            98            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 122 in file
+	'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_slave_selector.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           126            |    auto/auto     |
+===============================================
+Presto compilation completed successfully.
+Current design is now '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/apb_slave_selector.db:apb_slave_selector'
+Loaded 1 design.
+Current design is 'apb_slave_selector'.
+apb_slave_selector
+read_Verilog ../rtl/pulse_sync.v
+Loading verilog file '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/pulse_sync.v'
+Detecting input file type automatically (-rtl or -netlist).
+Reading with Presto HDL Compiler (equivalent to -rtl option).
+Running PRESTO HDLC
+Compiling source file /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/pulse_sync.v
+
+Inferred memory devices in process
+	in routine pulse_sync line 5 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/pulse_sync.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      meta1_reg      | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|      meta3_reg      | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|      meta2_reg      | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Current design is now '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/pulse_sync.db:pulse_sync'
+Loaded 1 design.
+Current design is 'pulse_sync'.
+pulse_sync
+read_Verilog ../rtl/sync_2dff.v
+Loading verilog file '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sync_2dff.v'
+Detecting input file type automatically (-rtl or -netlist).
+Running DC verilog reader
+Performing 'read' command.
+Compiling source file /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/sync_2dff.v
+Reading with netlist reader (equivalent to -netlist option).
+Verilog netlist reader completed successfully.
+No designs were read
+read_Verilog ../rtl/addr_cal.v 
+Loading verilog file '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/addr_cal.v'
+Detecting input file type automatically (-rtl or -netlist).
+Reading with Presto HDL Compiler (equivalent to -rtl option).
+Running PRESTO HDLC
+Compiling source file /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/addr_cal.v
+Warning:  /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/addr_cal.v:95: signed to unsigned assignment occurs. (VER-318)
+Warning:  /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/addr_cal.v:96: signed to unsigned assignment occurs. (VER-318)
+
+Inferred memory devices in process
+	in routine addr_cal line 119 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/addr_cal.v'.
+===================================================================================
+|      Register Name      |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===================================================================================
+|   write_next_addr_reg   | Flip-flop |  32   |  Y  | N  | N  | N  | N  | N  | N  |
+|     w_addr_push_reg     | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|       w_count_reg       | Flip-flop |   5   |  Y  | N  | Y  | N  | N  | N  | N  |
+| waddr_calc_progress_reg | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|        w_pop_reg        | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===================================================================================
+
+Inferred memory devices in process
+	in routine addr_cal line 177 in file
+		'/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/addr_cal.v'.
+===================================================================================
+|      Register Name      |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===================================================================================
+|   read_next_addr_reg    | Flip-flop |  32   |  Y  | N  | N  | N  | N  | N  | N  |
+|     r_addr_push_reg     | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|       r_count_reg       | Flip-flop |   5   |  Y  | N  | Y  | N  | N  | N  | N  |
+| raddr_calc_progress_reg | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|        r_pop_reg        | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===================================================================================
+Presto compilation completed successfully.
+Current design is now '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/addr_cal.db:addr_cal'
+Loaded 1 design.
+Current design is 'addr_cal'.
+addr_cal
+read_Verilog ../rtl/axi_2_apb_top.v
+Loading verilog file '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/axi_2_apb_top.v'
+Detecting input file type automatically (-rtl or -netlist).
+Reading with Presto HDL Compiler (equivalent to -rtl option).
+Running PRESTO HDLC
+Compiling source file /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/axi_2_apb_top.v
+Warning:  /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/axi_2_apb_top.v:134: the undeclared symbol 'wd_push1' assumed to have the default net type, which is 'wire'. (VER-936)
+Presto compilation completed successfully.
+Current design is now '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/axi_2_apb_top.db:axi_2_apb_top'
+Loaded 1 design.
+Current design is 'axi_2_apb_top'.
+axi_2_apb_top
+#elaborate axi_2_apb_top
+set_dont_touch [get_designs *sync_sram*]
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=2,DW=48". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=6,DW=37". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=6,DW=39". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'sync_fifo' instantiated from design 'addr_cal' with
+	the parameters "AW=6,DW=43". (HDL-193)
+Warning: Cannot find the design 'sync_fifo' in the library 'WORK'. (LBR-1)
+Warning: Unable to resolve reference 'dp_fifo' in 'fifo_sb'. (LINK-5)
+Warning: Unable to resolve reference 'sync_fifo' in 'addr_cal'. (LINK-5)
+Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+1
+set_dont_touch [get_designs *dp_sram*]
+Error: Can't find designs matching '*dp_sram*'. (UID-109)
+Error: Value for list 'object_list' must have 1 elements. (CMD-036)
+0
+link
+
+  Linking design 'axi_2_apb_top'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (14 designs)              /home1/BPRN19/CDhanushree/AXI_TO_APB/Design/rtl/axi_2_apb_top.db, etc
+  lsi_10k (library)           /home/cad/eda/SYNOPSYS/Design_Compiler_2022.03/syn/T-2022.03-SP4/libraries/syn/lsi_10k.db
+
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=2,DW=48". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=6,DW=37". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=6,DW=39". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'sync_fifo' instantiated from design 'addr_cal' with
+	the parameters "AW=6,DW=43". (HDL-193)
+Warning: Cannot find the design 'sync_fifo' in the library 'WORK'. (LBR-1)
+Warning: Unable to resolve reference 'dp_fifo' in 'fifo_sb'. (LINK-5)
+Warning: Unable to resolve reference 'sync_fifo' in 'addr_cal'. (LINK-5)
+0
+source ../constraint/top.con
+Warning: Can't find object 'ms_axi_to_apb_clk_in' in design 'axi_2_apb_top'. (UID-95)
+Error: Value for list 'source_objects' must have 1 elements. (CMD-036)
+0
+check_design
+Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+ 
+****************************************
+check_design summary:
+Version:     T-2022.03-SP4
+Date:        Fri Mar 20 19:00:14 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                    450
+    Multiply driven inputs (LINT-6)                               210
+    Feedthrough (LINT-29)                                         239
+    Shorted outputs (LINT-31)                                       1
+
+Cells                                                              11
+    Cells do not drive (LINT-1)                                    11
+
+Tristate                                                          110
+    A tristate bus has a non tri-state driver (LINT-34)           110
+--------------------------------------------------------------------------------
+
+Warning: In design 'addr_cal', cell 'C674' does not drive any nets. (LINT-1)
+Warning: In design 'addr_cal', cell 'C675' does not drive any nets. (LINT-1)
+Warning: In design 'apb_master_if', cell 'C1637' does not drive any nets. (LINT-1)
+Warning: In design 'apb_master_if', cell 'C1683' does not drive any nets. (LINT-1)
+Warning: In design 'arbiter', cell 'B_17' does not drive any nets. (LINT-1)
+Warning: In design 'arbiter', cell 'C448' does not drive any nets. (LINT-1)
+Warning: In design 'arbiter', cell 'B_19' does not drive any nets. (LINT-1)
+Warning: In design 'arbiter', cell 'C467' does not drive any nets. (LINT-1)
+Warning: In design 'arbiter', cell 'C528' does not drive any nets. (LINT-1)
+Warning: In design 'arbiter', cell 'B_23' does not drive any nets. (LINT-1)
+Warning: In design 'arbiter', cell 'B_24' does not drive any nets. (LINT-1)
+Warning: In design 'fifo_sb', input port 'sclk' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 's_rstn' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_push' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[47]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[46]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[45]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[44]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[43]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[42]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[41]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[40]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[39]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[38]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[37]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[36]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[35]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[34]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[33]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[32]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[31]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[30]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[29]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[28]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[27]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[26]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[25]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[24]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[23]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[22]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[21]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[20]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[19]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[18]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[17]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[16]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[15]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[14]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[13]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[12]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[11]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[10]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[9]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[8]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[7]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[6]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[5]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[4]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[3]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[2]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[1]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_wdata[0]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_push' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[36]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[35]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[34]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[33]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[32]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[31]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[30]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[29]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[28]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[27]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[26]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[25]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[24]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[23]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[22]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[21]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[20]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[19]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[18]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[17]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[16]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[15]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[14]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[13]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[12]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[11]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[10]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[9]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[8]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[7]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[6]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[5]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[4]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[3]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[2]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[1]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_wdata[0]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_push' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[47]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[46]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[45]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[44]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[43]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[42]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[41]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[40]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[39]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[38]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[37]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[36]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[35]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[34]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[33]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[32]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[31]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[30]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[29]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[28]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[27]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[26]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[25]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[24]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[23]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[22]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[21]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[20]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[19]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[18]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[17]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[16]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[15]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[14]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[13]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[12]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[11]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[10]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[9]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[8]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[7]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[6]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[5]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[4]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[3]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[2]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[1]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_wdata[0]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_pop' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'mclk' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'm_rstn' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wa_pop' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'wd_pop' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'ra_pop' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_push' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[38]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[37]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[36]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[35]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[34]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[33]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[32]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[31]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[30]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[29]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[28]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[27]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[26]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[25]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[24]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[23]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[22]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[21]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[20]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[19]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[18]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[17]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[16]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[15]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[14]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[13]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[12]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[11]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[10]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[9]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[8]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[7]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[6]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[5]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[4]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[3]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[2]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[1]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'fifo_sb', input port 'rd_wdata[0]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'pclk' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'presetn' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'waddr_ren' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'raddr_ren' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'waddr_ctrl_rdata[47]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'waddr_ctrl_rdata[46]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'waddr_ctrl_rdata[45]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'waddr_ctrl_rdata[39]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'waddr_ctrl_rdata[38]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'waddr_ctrl_rdata[37]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'waddr_ctrl_rdata[36]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'waddr_ctrl_rdata[3]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'waddr_ctrl_rdata[2]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'waddr_ctrl_rdata[1]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'waddr_ctrl_rdata[0]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'raddr_ctrl_rdata[47]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'raddr_ctrl_rdata[46]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'raddr_ctrl_rdata[45]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'raddr_ctrl_rdata[39]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'raddr_ctrl_rdata[38]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'raddr_ctrl_rdata[37]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'raddr_ctrl_rdata[36]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'raddr_ctrl_rdata[3]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'raddr_ctrl_rdata[2]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'raddr_ctrl_rdata[1]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'addr_cal', input port 'raddr_ctrl_rdata[0]' drives wired logic; the port direction may have been specified incorrectly. (LINT-6)
+Warning: In design 'AXI_slave', input port 'Awid[3]' is connected directly to output port 'w_addr_ctrl[3]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awid[2]' is connected directly to output port 'w_addr_ctrl[2]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awid[1]' is connected directly to output port 'w_addr_ctrl[1]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awid[0]' is connected directly to output port 'w_addr_ctrl[0]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[31]' is connected directly to output port 'w_addr_ctrl[35]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[30]' is connected directly to output port 'w_addr_ctrl[34]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[29]' is connected directly to output port 'w_addr_ctrl[33]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[28]' is connected directly to output port 'w_addr_ctrl[32]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[27]' is connected directly to output port 'w_addr_ctrl[31]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[26]' is connected directly to output port 'w_addr_ctrl[30]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[25]' is connected directly to output port 'w_addr_ctrl[29]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[24]' is connected directly to output port 'w_addr_ctrl[28]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[23]' is connected directly to output port 'w_addr_ctrl[27]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[22]' is connected directly to output port 'w_addr_ctrl[26]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[21]' is connected directly to output port 'w_addr_ctrl[25]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[20]' is connected directly to output port 'w_addr_ctrl[24]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[19]' is connected directly to output port 'w_addr_ctrl[23]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[18]' is connected directly to output port 'w_addr_ctrl[22]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[17]' is connected directly to output port 'w_addr_ctrl[21]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[16]' is connected directly to output port 'w_addr_ctrl[20]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[15]' is connected directly to output port 'w_addr_ctrl[19]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[14]' is connected directly to output port 'w_addr_ctrl[18]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[13]' is connected directly to output port 'w_addr_ctrl[17]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[12]' is connected directly to output port 'w_addr_ctrl[16]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[11]' is connected directly to output port 'w_addr_ctrl[15]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[10]' is connected directly to output port 'w_addr_ctrl[14]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[9]' is connected directly to output port 'w_addr_ctrl[13]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[8]' is connected directly to output port 'w_addr_ctrl[12]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[7]' is connected directly to output port 'w_addr_ctrl[11]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[6]' is connected directly to output port 'w_addr_ctrl[10]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[5]' is connected directly to output port 'w_addr_ctrl[9]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[4]' is connected directly to output port 'w_addr_ctrl[8]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[3]' is connected directly to output port 'w_addr_ctrl[7]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[2]' is connected directly to output port 'w_addr_ctrl[6]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[1]' is connected directly to output port 'w_addr_ctrl[5]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awaddr[0]' is connected directly to output port 'w_addr_ctrl[4]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awlen[3]' is connected directly to output port 'w_addr_ctrl[39]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awlen[2]' is connected directly to output port 'w_addr_ctrl[38]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awlen[1]' is connected directly to output port 'w_addr_ctrl[37]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awlen[0]' is connected directly to output port 'w_addr_ctrl[36]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awsize[2]' is connected directly to output port 'w_addr_ctrl[42]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awsize[1]' is connected directly to output port 'w_addr_ctrl[41]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awsize[0]' is connected directly to output port 'w_addr_ctrl[40]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awburst[1]' is connected directly to output port 'w_addr_ctrl[44]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awburst[0]' is connected directly to output port 'w_addr_ctrl[43]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awprot[2]' is connected directly to output port 'w_addr_ctrl[47]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awprot[1]' is connected directly to output port 'w_addr_ctrl[46]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Awprot[0]' is connected directly to output port 'w_addr_ctrl[45]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[31]' is connected directly to output port 'w_data_ctrl[31]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[30]' is connected directly to output port 'w_data_ctrl[30]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[29]' is connected directly to output port 'w_data_ctrl[29]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[28]' is connected directly to output port 'w_data_ctrl[28]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[27]' is connected directly to output port 'w_data_ctrl[27]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[26]' is connected directly to output port 'w_data_ctrl[26]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[25]' is connected directly to output port 'w_data_ctrl[25]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[24]' is connected directly to output port 'w_data_ctrl[24]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[23]' is connected directly to output port 'w_data_ctrl[23]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[22]' is connected directly to output port 'w_data_ctrl[22]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[21]' is connected directly to output port 'w_data_ctrl[21]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[20]' is connected directly to output port 'w_data_ctrl[20]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[19]' is connected directly to output port 'w_data_ctrl[19]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[18]' is connected directly to output port 'w_data_ctrl[18]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[17]' is connected directly to output port 'w_data_ctrl[17]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[16]' is connected directly to output port 'w_data_ctrl[16]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[15]' is connected directly to output port 'w_data_ctrl[15]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[14]' is connected directly to output port 'w_data_ctrl[14]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[13]' is connected directly to output port 'w_data_ctrl[13]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[12]' is connected directly to output port 'w_data_ctrl[12]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[11]' is connected directly to output port 'w_data_ctrl[11]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[10]' is connected directly to output port 'w_data_ctrl[10]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[9]' is connected directly to output port 'w_data_ctrl[9]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[8]' is connected directly to output port 'w_data_ctrl[8]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[7]' is connected directly to output port 'w_data_ctrl[7]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[6]' is connected directly to output port 'w_data_ctrl[6]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[5]' is connected directly to output port 'w_data_ctrl[5]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[4]' is connected directly to output port 'w_data_ctrl[4]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[3]' is connected directly to output port 'w_data_ctrl[3]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[2]' is connected directly to output port 'w_data_ctrl[2]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[1]' is connected directly to output port 'w_data_ctrl[1]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wdata[0]' is connected directly to output port 'w_data_ctrl[0]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wstrb[3]' is connected directly to output port 'w_data_ctrl[35]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wstrb[2]' is connected directly to output port 'w_data_ctrl[34]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wstrb[1]' is connected directly to output port 'w_data_ctrl[33]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wstrb[0]' is connected directly to output port 'w_data_ctrl[32]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Wlast' is connected directly to output port 'w_data_ctrl[36]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Arid[3]' is connected directly to output port 'r_addr_ctrl[3]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Arid[2]' is connected directly to output port 'r_addr_ctrl[2]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Arid[1]' is connected directly to output port 'r_addr_ctrl[1]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Arid[0]' is connected directly to output port 'r_addr_ctrl[0]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[31]' is connected directly to output port 'r_addr_ctrl[35]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[30]' is connected directly to output port 'r_addr_ctrl[34]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[29]' is connected directly to output port 'r_addr_ctrl[33]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[28]' is connected directly to output port 'r_addr_ctrl[32]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[27]' is connected directly to output port 'r_addr_ctrl[31]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[26]' is connected directly to output port 'r_addr_ctrl[30]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[25]' is connected directly to output port 'r_addr_ctrl[29]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[24]' is connected directly to output port 'r_addr_ctrl[28]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[23]' is connected directly to output port 'r_addr_ctrl[27]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[22]' is connected directly to output port 'r_addr_ctrl[26]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[21]' is connected directly to output port 'r_addr_ctrl[25]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[20]' is connected directly to output port 'r_addr_ctrl[24]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[19]' is connected directly to output port 'r_addr_ctrl[23]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[18]' is connected directly to output port 'r_addr_ctrl[22]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[17]' is connected directly to output port 'r_addr_ctrl[21]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[16]' is connected directly to output port 'r_addr_ctrl[20]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[15]' is connected directly to output port 'r_addr_ctrl[19]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[14]' is connected directly to output port 'r_addr_ctrl[18]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[13]' is connected directly to output port 'r_addr_ctrl[17]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[12]' is connected directly to output port 'r_addr_ctrl[16]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[11]' is connected directly to output port 'r_addr_ctrl[15]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[10]' is connected directly to output port 'r_addr_ctrl[14]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[9]' is connected directly to output port 'r_addr_ctrl[13]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[8]' is connected directly to output port 'r_addr_ctrl[12]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[7]' is connected directly to output port 'r_addr_ctrl[11]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[6]' is connected directly to output port 'r_addr_ctrl[10]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[5]' is connected directly to output port 'r_addr_ctrl[9]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[4]' is connected directly to output port 'r_addr_ctrl[8]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[3]' is connected directly to output port 'r_addr_ctrl[7]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[2]' is connected directly to output port 'r_addr_ctrl[6]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[1]' is connected directly to output port 'r_addr_ctrl[5]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Araddr[0]' is connected directly to output port 'r_addr_ctrl[4]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Arlen[3]' is connected directly to output port 'r_addr_ctrl[39]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Arlen[2]' is connected directly to output port 'r_addr_ctrl[38]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Arlen[1]' is connected directly to output port 'r_addr_ctrl[37]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Arlen[0]' is connected directly to output port 'r_addr_ctrl[36]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Arsize[2]' is connected directly to output port 'r_addr_ctrl[42]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Arsize[1]' is connected directly to output port 'r_addr_ctrl[41]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Arsize[0]' is connected directly to output port 'r_addr_ctrl[40]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Arburst[1]' is connected directly to output port 'r_addr_ctrl[44]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Arburst[0]' is connected directly to output port 'r_addr_ctrl[43]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Arprot[2]' is connected directly to output port 'r_addr_ctrl[47]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Arprot[1]' is connected directly to output port 'r_addr_ctrl[46]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'Arprot[0]' is connected directly to output port 'r_addr_ctrl[45]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[37]' is connected directly to output port 'rresp[1]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[36]' is connected directly to output port 'rresp[0]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[35]' is connected directly to output port 'Rdata[31]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[34]' is connected directly to output port 'Rdata[30]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[33]' is connected directly to output port 'Rdata[29]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[32]' is connected directly to output port 'Rdata[28]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[31]' is connected directly to output port 'Rdata[27]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[30]' is connected directly to output port 'Rdata[26]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[29]' is connected directly to output port 'Rdata[25]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[28]' is connected directly to output port 'Rdata[24]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[27]' is connected directly to output port 'Rdata[23]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[26]' is connected directly to output port 'Rdata[22]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[25]' is connected directly to output port 'Rdata[21]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[24]' is connected directly to output port 'Rdata[20]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[23]' is connected directly to output port 'Rdata[19]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[22]' is connected directly to output port 'Rdata[18]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[21]' is connected directly to output port 'Rdata[17]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[20]' is connected directly to output port 'Rdata[16]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[19]' is connected directly to output port 'Rdata[15]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[18]' is connected directly to output port 'Rdata[14]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[17]' is connected directly to output port 'Rdata[13]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[16]' is connected directly to output port 'Rdata[12]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[15]' is connected directly to output port 'Rdata[11]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[14]' is connected directly to output port 'Rdata[10]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[13]' is connected directly to output port 'Rdata[9]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[12]' is connected directly to output port 'Rdata[8]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[11]' is connected directly to output port 'Rdata[7]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[10]' is connected directly to output port 'Rdata[6]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[9]' is connected directly to output port 'Rdata[5]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[8]' is connected directly to output port 'Rdata[4]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[7]' is connected directly to output port 'Rdata[3]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[6]' is connected directly to output port 'Rdata[2]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[5]' is connected directly to output port 'Rdata[1]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[4]' is connected directly to output port 'Rdata[0]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[3]' is connected directly to output port 'Rid[3]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[2]' is connected directly to output port 'Rid[2]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[1]' is connected directly to output port 'Rid[1]'. (LINT-29)
+Warning: In design 'AXI_slave', input port 'r_data_ctrl[0]' is connected directly to output port 'Rid[0]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[31]' is connected directly to output port 'PWDATA[31]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[30]' is connected directly to output port 'PWDATA[30]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[29]' is connected directly to output port 'PWDATA[29]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[28]' is connected directly to output port 'PWDATA[28]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[27]' is connected directly to output port 'PWDATA[27]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[26]' is connected directly to output port 'PWDATA[26]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[25]' is connected directly to output port 'PWDATA[25]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[24]' is connected directly to output port 'PWDATA[24]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[23]' is connected directly to output port 'PWDATA[23]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[22]' is connected directly to output port 'PWDATA[22]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[21]' is connected directly to output port 'PWDATA[21]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[20]' is connected directly to output port 'PWDATA[20]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[19]' is connected directly to output port 'PWDATA[19]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[18]' is connected directly to output port 'PWDATA[18]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[17]' is connected directly to output port 'PWDATA[17]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[16]' is connected directly to output port 'PWDATA[16]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[15]' is connected directly to output port 'PWDATA[15]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[14]' is connected directly to output port 'PWDATA[14]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[13]' is connected directly to output port 'PWDATA[13]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[12]' is connected directly to output port 'PWDATA[12]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[11]' is connected directly to output port 'PWDATA[11]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[10]' is connected directly to output port 'PWDATA[10]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[9]' is connected directly to output port 'PWDATA[9]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[8]' is connected directly to output port 'PWDATA[8]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[7]' is connected directly to output port 'PWDATA[7]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[6]' is connected directly to output port 'PWDATA[6]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[5]' is connected directly to output port 'PWDATA[5]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[4]' is connected directly to output port 'PWDATA[4]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[3]' is connected directly to output port 'PWDATA[3]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[2]' is connected directly to output port 'PWDATA[2]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[1]' is connected directly to output port 'PWDATA[1]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'wdata_strb[0]' is connected directly to output port 'PWDATA[0]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'araddr_ctrl[3]' is connected directly to output port 'rdata_serr[3]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'araddr_ctrl[2]' is connected directly to output port 'rdata_serr[2]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'araddr_ctrl[1]' is connected directly to output port 'rdata_serr[1]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'araddr_ctrl[0]' is connected directly to output port 'rdata_serr[0]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[31]' is connected directly to output port 'rdata_serr[35]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[30]' is connected directly to output port 'rdata_serr[34]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[29]' is connected directly to output port 'rdata_serr[33]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[28]' is connected directly to output port 'rdata_serr[32]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[27]' is connected directly to output port 'rdata_serr[31]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[26]' is connected directly to output port 'rdata_serr[30]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[25]' is connected directly to output port 'rdata_serr[29]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[24]' is connected directly to output port 'rdata_serr[28]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[23]' is connected directly to output port 'rdata_serr[27]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[22]' is connected directly to output port 'rdata_serr[26]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[21]' is connected directly to output port 'rdata_serr[25]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[20]' is connected directly to output port 'rdata_serr[24]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[19]' is connected directly to output port 'rdata_serr[23]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[18]' is connected directly to output port 'rdata_serr[22]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[17]' is connected directly to output port 'rdata_serr[21]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[16]' is connected directly to output port 'rdata_serr[20]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[15]' is connected directly to output port 'rdata_serr[19]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[14]' is connected directly to output port 'rdata_serr[18]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[13]' is connected directly to output port 'rdata_serr[17]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[12]' is connected directly to output port 'rdata_serr[16]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[11]' is connected directly to output port 'rdata_serr[15]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[10]' is connected directly to output port 'rdata_serr[14]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[9]' is connected directly to output port 'rdata_serr[13]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[8]' is connected directly to output port 'rdata_serr[12]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[7]' is connected directly to output port 'rdata_serr[11]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[6]' is connected directly to output port 'rdata_serr[10]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[5]' is connected directly to output port 'rdata_serr[9]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[4]' is connected directly to output port 'rdata_serr[8]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[3]' is connected directly to output port 'rdata_serr[7]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[2]' is connected directly to output port 'rdata_serr[6]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[1]' is connected directly to output port 'rdata_serr[5]'. (LINT-29)
+Warning: In design 'apb_master_if', input port 'PRDATA[0]' is connected directly to output port 'rdata_serr[4]'. (LINT-29)
+Warning: In design 'apb_master_if', output port 'waddr_ren' is connected directly to output port 'data_ren'. (LINT-31)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[0]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_0'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[1]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_1'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[2]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_2'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[3]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_3'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[4]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_4'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[5]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_5'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[6]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_6'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[7]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_7'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[8]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_8'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[9]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_9'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[10]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_10'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[11]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_11'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[12]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_12'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[13]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_13'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[14]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_14'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[15]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_15'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[16]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_16'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[17]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_17'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[18]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_18'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[19]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_19'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[20]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_20'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[21]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_21'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[22]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_22'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[23]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_23'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[24]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_24'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[25]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_25'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[26]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_26'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[27]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_27'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[28]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_28'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[29]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_29'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[30]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_30'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'PRDATA1[31]' has non three-state driver 'APB_SLAVE_SELECTOR_DUT/C911/Z_31'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'raddr_ren1' has non three-state driver 'APB_MASTER_DUT/ARBITER_DUT/C387/Z_0'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'waddr_ren1' has non three-state driver 'APB_MASTER_DUT/ARBITER_DUT/C391/Z_0'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'rdata_serr1[36]' has non three-state driver 'APB_MASTER_DUT/C1486/Z_0'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'rdata_serr1[37]' has non three-state driver 'APB_MASTER_DUT/C1486/Z_1'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'rdata_serr1[38]' has non three-state driver 'APB_MASTER_DUT/B_26/Z'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'rdata_wen1' has non three-state driver 'APB_MASTER_DUT/C1528/Z'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'raddr_fifo_pop1' has non three-state driver 'ADDR_CAL_DUT/RPULSE_SYNC_DUT/C22/Z'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'waddr_fifo_pop1' has non three-state driver 'ADDR_CAL_DUT/WPULSE_SYNC_DUT/C22/Z'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'rd_pop1' has non three-state driver 'AXI_SLAVE_DUT/C233/Z'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ra_push1' has non three-state driver 'AXI_SLAVE_DUT/C187/Z'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'wd_push1' has non three-state driver 'AXI_SLAVE_DUT/C185/Z'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'wa_push1' has non three-state driver 'AXI_SLAVE_DUT/C221/Z'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[4]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[0]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[5]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[1]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[6]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[2]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[7]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[3]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[8]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[4]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[9]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[5]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[10]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[6]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[11]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[7]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[12]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[8]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[13]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[9]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[14]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[10]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[15]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[11]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[16]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[12]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[17]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[13]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[18]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[14]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[19]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[15]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[20]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[16]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[21]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[17]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[22]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[18]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[23]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[19]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[24]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[20]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[25]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[21]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[26]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[22]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[27]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[23]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[28]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[24]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[29]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[25]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[30]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[26]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[31]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[27]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[32]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[28]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[33]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[29]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[34]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[30]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_read_prot_addr_id[35]' has non three-state driver 'ADDR_CAL_DUT/read_next_addr_reg[31]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/r_addr_push' has non three-state driver 'ADDR_CAL_DUT/r_addr_push_reg/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[4]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[0]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[5]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[1]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[6]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[2]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[7]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[3]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[8]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[4]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[9]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[5]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[10]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[6]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[11]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[7]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[12]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[8]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[13]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[9]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[14]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[10]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[15]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[11]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[16]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[12]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[17]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[13]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[18]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[14]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[19]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[15]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[20]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[16]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[21]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[17]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[22]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[18]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[23]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[19]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[24]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[20]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[25]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[21]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[26]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[22]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[27]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[23]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[28]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[24]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[29]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[25]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[30]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[26]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[31]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[27]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[32]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[28]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[33]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[29]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[34]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[30]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_write_prot_addr_id[35]' has non three-state driver 'ADDR_CAL_DUT/write_next_addr_reg[31]/Q'. (LINT-34)
+Warning: In design 'axi_2_apb_top', three-state bus 'ADDR_CAL_DUT/w_addr_push' has non three-state driver 'ADDR_CAL_DUT/w_addr_push_reg/Q'. (LINT-34)
+1
+current_design  axi_2_apb_top
+Current design is 'axi_2_apb_top'.
+{axi_2_apb_top}
+compile_ultra -only_map -no_autoungroup
+Loading db file '/home/cad/eda/SYNOPSYS/Design_Compiler_2022.03/syn/T-2022.03-SP4/libraries/syn/dw_foundation.sldb'
+Warning: DesignWare synthetic library dw_foundation.sldb is added to the synthetic_library in the current command. (UISN-40)
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=2,DW=48". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=6,DW=37". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=6,DW=39". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'sync_fifo' instantiated from design 'addr_cal' with
+	the parameters "AW=6,DW=43". (HDL-193)
+Warning: Cannot find the design 'sync_fifo' in the library 'WORK'. (LBR-1)
+Warning: Unable to resolve reference 'dp_fifo' in 'fifo_sb'. (LINK-5)
+Warning: Unable to resolve reference 'sync_fifo' in 'addr_cal'. (LINK-5)
+Information: Performing power optimization. (PWR-850)
+Alib files are up-to-date.
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | T-2022.03-DWBB_202203.4 |     *     |
+| Licensed DW Building Blocks        | T-2022.03-DWBB_202203.4 |     *     |
+============================================================================
+
+====================================================================================================
+| Flow Information                                                                                 |
+----------------------------------------------------------------------------------------------------
+| Flow         | Design Compiler WLM                                                               |
+| Comand Line  | compile_ultra -no_autoungroup                                                     |
+====================================================================================================
+| Design Information                                      | Value                                  |
+====================================================================================================
+| Number of Scenarios                                     | 0                                      |
+| Leaf Cell Count                                         | 1516                                   |
+| Number of User Hierarchies                              | 12                                     |
+| Sequential Cell Count                                   | 226                                    |
+| Macro Count                                             | 0                                      |
+| Number of Power Domains                                 | 0                                      |
+| Number of Path Groups                                   | 1                                      |
+| Number of VT Class                                      | 0                                      |
+| Number of Clocks                                        | 0                                      |
+| Number of Dont Touch Cells                              | 375                                    |
+| Number of Dont Touch Nets                               | 0                                      |
+| Number of Size Only Cells                               | 66                                     |
+| Design with UPF Data                                    | false                                  |
+====================================================================================================
+Information: Sequential output inversion is enabled.  SVF file must be used for formal verification. (OPT-1208)
+
+Information: There are 571 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+Information: Uniquified 2 instances of design 'sync_2dff'. (OPT-1056)
+Information: Uniquified 3 instances of design 'pulse_sync'. (OPT-1056)
+  Simplifying Design 'axi_2_apb_top'
+
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=2,DW=48". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=6,DW=37". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=6,DW=39". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'sync_fifo' instantiated from design 'addr_cal' with
+	the parameters "AW=6,DW=43". (HDL-193)
+Warning: Cannot find the design 'sync_fifo' in the library 'WORK'. (LBR-1)
+Warning: Unable to resolve reference 'dp_fifo' in 'fifo_sb'. (LINK-5)
+Warning: Unable to resolve reference 'sync_fifo' in 'addr_cal'. (LINK-5)
+Loaded alib file './alib-52/lsi_10k.db.alib'
+Information: State dependent leakage is now switched from on to off.
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'axi_2_apb_top'
+  Processing 'addr_cal'
+ Implement Synthetic for 'addr_cal'.
+Information: Added key list 'DesignWare' to design 'addr_cal'. (DDB-72)
+  Processing 'apb_csr'
+  Processing 'fifo_sb'
+  Processing 'apb_slave_selector'
+  Processing 'apb_master_if'
+Information: Added key list 'DesignWare' to design 'apb_master_if'. (DDB-72)
+Information: The register 'err_reg[16]' is a constant and will be removed. (OPT-1206)
+Information: The register 'd_err_reg[16]' is a constant and will be removed. (OPT-1206)
+Information: The register 'pslverr_reg[16]' is a constant and will be removed. (OPT-1206)
+Information: The register 'dec_err_reg[16]' is a constant and will be removed. (OPT-1206)
+  Processing 'arbiter'
+Information: Added key list 'DesignWare' to design 'arbiter'. (DDB-72)
+  Processing 'AXI_slave'
+  Processing 'pulse_sync_0'
+  Processing 'sync_2dff_0'
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=2,DW=48". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=6,DW=37". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=6,DW=39". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'sync_fifo' instantiated from design 'addr_cal' with
+	the parameters "AW=6,DW=43". (HDL-193)
+Warning: Cannot find the design 'sync_fifo' in the library 'WORK'. (LBR-1)
+Warning: Unable to resolve reference 'dp_fifo' in 'fifo_sb'. (LINK-5)
+Warning: Unable to resolve reference 'sync_fifo' in 'addr_cal'. (LINK-5)
+
+  Updating timing information
+Information: The register 'APB_MASTER_DUT/ARBITER_DUT/cmd_cnt_reg[2]' will be removed. (OPT-1207)
+Information: Updating design information... (UID-85)
+Warning: Main library 'lsi_10k' does not specify the following unit required for power: 'Leakage Power'. (PWR-424)
+Warning: Target library(s) are not characterized for internal power.  Compile with power constraints is NOT recommended. (PWR-13)
+Information: Complementing port 'decode_err' in design 'apb_master_if'.
+	 The new name of the port is 'decode_err_BAR'. (OPT-319)
+Information: Complementing port 'decode_err' in design 'apb_slave_selector'.
+	 The new name of the port is 'decode_err_BAR'. (OPT-319)
+
+  Beginning Mapping Optimizations  (Ultra High effort)
+  -------------------------------
+  Mapping Optimization (Phase 1)
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:05    4466.0      0.00       0.0       0.0                              0.0000
+    0:00:05    4444.0      0.00       0.0       0.0                              0.0000
+
+  Beginning Constant Register Removal
+  -----------------------------------
+
+  Beginning Global Optimizations
+  ------------------------------
+No buffer cells compatible for Numerical Synthesis
+  Global Optimization (Phase 1)
+  Global Optimization (Phase 2)
+  Global Optimization (Phase 3)
+  Global Optimization (Phase 4)
+  Global Optimization (Phase 5)
+  Global Optimization (Phase 6)
+  Global Optimization (Phase 7)
+  Global Optimization (Phase 8)
+  Global Optimization (Phase 9)
+  Global Optimization (Phase 10)
+  Global Optimization (Phase 11)
+  Global Optimization (Phase 12)
+  Global Optimization (Phase 13)
+  Global Optimization (Phase 14)
+  Global Optimization (Phase 15)
+  Global Optimization (Phase 16)
+  Global Optimization (Phase 17)
+  Global Optimization (Phase 18)
+  Global Optimization (Phase 19)
+  Global Optimization (Phase 20)
+  Global Optimization (Phase 21)
+  Global Optimization (Phase 22)
+  Global Optimization (Phase 23)
+  Global Optimization (Phase 24)
+  Global Optimization (Phase 25)
+  Global Optimization (Phase 26)
+  Global Optimization (Phase 27)
+  Global Optimization (Phase 28)
+  Global Optimization (Phase 29)
+  Global Optimization (Phase 30)
+
+  Beginning Isolate Ports
+  -----------------------
+
+  Beginning Delay Optimization
+  ----------------------------
+    0:00:05    4386.0      0.00       0.0       0.0                              0.0000
+    0:00:05    4386.0      0.00       0.0       0.0                              0.0000
+    0:00:05    4386.0      0.00       0.0       0.0                              0.0000
+    0:00:05    4386.0      0.00       0.0       0.0                              0.0000
+    0:00:05    4384.0      0.00       0.0       0.0                              0.0000
+    0:00:05    4384.0      0.00       0.0       0.0                              0.0000
+
+  Beginning WLM Backend Optimization
+  --------------------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:06    4384.0      0.00       0.0       0.0                              0.0000
+    0:00:06    4384.0      0.00       0.0       0.0                              0.0000
+    0:00:06    4384.0      0.00       0.0       0.0                              0.0000
+    0:00:06    4384.0      0.00       0.0       0.0                              0.0000
+    0:00:06    4384.0      0.00       0.0       0.0                              0.0000
+    0:00:06    4378.0      0.00       0.0       0.0                              0.0000
+    0:00:06    4378.0      0.00       0.0       0.0                              0.0000
+    0:00:06    4378.0      0.00       0.0       0.0                              0.0000
+    0:00:06    4378.0      0.00       0.0       0.0                              0.0000
+    0:00:06    4378.0      0.00       0.0       0.0                              0.0000
+    0:00:06    4378.0      0.00       0.0       0.0                              0.0000
+Loading db file '/home/cad/eda/SYNOPSYS/Design_Compiler_2022.03/syn/T-2022.03-SP4/libraries/syn/lsi_10k.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=2,DW=48". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=6,DW=37". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'dp_fifo' instantiated from design 'fifo_sb' with
+	the parameters "AW=6,DW=39". (HDL-193)
+Warning: Cannot find the design 'dp_fifo' in the library 'WORK'. (LBR-1)
+Information: Building the design 'sync_fifo' instantiated from design 'addr_cal' with
+	the parameters "AW=6,DW=43". (HDL-193)
+Warning: Cannot find the design 'sync_fifo' in the library 'WORK'. (LBR-1)
+Warning: Unable to resolve reference 'dp_fifo' in 'fifo_sb'. (LINK-5)
+Warning: Unable to resolve reference 'sync_fifo' in 'addr_cal'. (LINK-5)
+Information: State dependent leakage is now switched from off to on.
+Warning: Main library 'lsi_10k' does not specify the following unit required for power: 'Leakage Power'. (PWR-424)
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: There is no defined clock in the design. (PWR-80)
+Warning: Design has unannotated black box outputs. (PWR-428)
+1
+#compile_ultra -no_autoungroup
+report_timing -path full > timing_report_axi_2_apb_top.txt
+#report_area > area_report_axi_2_apb_top.txt
+#report_power > power_report_axi_2_apb_top.txt
+write_file -f verilog -hier -output ../netlist/axi_2_apb_top_netlist.v
+Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+Writing verilog file '/home1/BPRN19/CDhanushree/AXI_TO_APB/Design/netlist/axi_2_apb_top_netlist.v'.
+Warning: Verilog 'assign' or 'tran' statements are written out. (VO-4)
+1
+1
+dc_shell> start_gui
+dc_shell> Current design is 'axi_2_apb_top'.
+dc_shell> 4.1.1
+Current design is 'axi_2_apb_top'.
+dc_shell> Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+dc_shell> Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+dc_shell> Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+dc_shell> Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+dc_shell> Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+dc_shell> Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+dc_shell> Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+dc_shell> Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+dc_shell> Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+dc_shell> Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+dc_shell> Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+dc_shell> Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+dc_shell> Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+dc_shell> Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+dc_shell> Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+dc_shell> Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+dc_shell> Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+dc_shell> Warning: Design 'axi_2_apb_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+dc_shell> 
